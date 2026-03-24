@@ -1,0 +1,35 @@
+running egg_info
+creating ../../../build/origincar_qr/origincar_qr.egg-info
+writing ../../../build/origincar_qr/origincar_qr.egg-info/PKG-INFO
+writing dependency_links to ../../../build/origincar_qr/origincar_qr.egg-info/dependency_links.txt
+writing entry points to ../../../build/origincar_qr/origincar_qr.egg-info/entry_points.txt
+writing requirements to ../../../build/origincar_qr/origincar_qr.egg-info/requires.txt
+writing top-level names to ../../../build/origincar_qr/origincar_qr.egg-info/top_level.txt
+writing manifest file '../../../build/origincar_qr/origincar_qr.egg-info/SOURCES.txt'
+reading manifest file '../../../build/origincar_qr/origincar_qr.egg-info/SOURCES.txt'
+writing manifest file '../../../build/origincar_qr/origincar_qr.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /userdata/dev_ws/build/origincar_qr/build
+creating /userdata/dev_ws/build/origincar_qr/build/lib
+creating /userdata/dev_ws/build/origincar_qr/build/lib/origincar_qr
+copying origincar_qr/li4.py -> /userdata/dev_ws/build/origincar_qr/build/lib/origincar_qr
+copying origincar_qr/__init__.py -> /userdata/dev_ws/build/origincar_qr/build/lib/origincar_qr
+running install
+running install_lib
+creating /userdata/dev_ws/install/origincar_qr/lib/python3.10/site-packages/origincar_qr
+copying /userdata/dev_ws/build/origincar_qr/build/lib/origincar_qr/li4.py -> /userdata/dev_ws/install/origincar_qr/lib/python3.10/site-packages/origincar_qr
+copying /userdata/dev_ws/build/origincar_qr/build/lib/origincar_qr/__init__.py -> /userdata/dev_ws/install/origincar_qr/lib/python3.10/site-packages/origincar_qr
+byte-compiling /userdata/dev_ws/install/origincar_qr/lib/python3.10/site-packages/origincar_qr/li4.py to li4.cpython-310.pyc
+byte-compiling /userdata/dev_ws/install/origincar_qr/lib/python3.10/site-packages/origincar_qr/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /userdata/dev_ws/install/origincar_qr/share/ament_index
+creating /userdata/dev_ws/install/origincar_qr/share/ament_index/resource_index
+creating /userdata/dev_ws/install/origincar_qr/share/ament_index/resource_index/packages
+copying resource/origincar_qr -> /userdata/dev_ws/install/origincar_qr/share/ament_index/resource_index/packages
+copying package.xml -> /userdata/dev_ws/install/origincar_qr/share/origincar_qr
+running install_egg_info
+Copying ../../../build/origincar_qr/origincar_qr.egg-info to /userdata/dev_ws/install/origincar_qr/lib/python3.10/site-packages/origincar_qr-0.0.0-py3.10.egg-info
+running install_scripts
+Installing li4 script to /userdata/dev_ws/install/origincar_qr/lib/origincar_qr
+writing list of installed files to '/userdata/dev_ws/build/origincar_qr/install.log'

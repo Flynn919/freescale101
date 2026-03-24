@@ -1,0 +1,85 @@
+[2.063s] Invoking command in '/userdata/dev_ws/build/imu_complementary_filter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /userdata/dev_ws/src/origincar/imu_complementary_filter -DCMAKE_INSTALL_PREFIX=/userdata/dev_ws/install/imu_complementary_filter
+[4.277s] -- The C compiler identification is GNU 11.2.0
+[4.281s] -- The CXX compiler identification is GNU 11.2.0
+[4.282s] -- Detecting C compiler ABI info
+[4.284s] -- Detecting C compiler ABI info - done
+[4.285s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.288s] -- Detecting C compile features
+[4.292s] -- Detecting C compile features - done
+[4.292s] -- Detecting CXX compiler ABI info
+[4.293s] -- Detecting CXX compiler ABI info - done
+[4.295s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.296s] -- Detecting CXX compile features
+[4.297s] -- Detecting CXX compile features - done
+[4.298s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.174s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.822s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[6.019s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[6.046s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.102s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.180s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.287s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.631s] -- Found message_filters: 4.3.5 (/opt/ros/humble/share/message_filters/cmake)
+[8.204s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[8.236s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[8.982s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[9.279s] -- Found FastRTPS: /opt/ros/humble/include  
+[9.557s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.697s] -- Looking for pthread.h
+[10.405s] -- Looking for pthread.h - found
+[10.407s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.118s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.129s] -- Found Threads: TRUE  
+[11.554s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[11.730s] -- Found tf2: 0.25.8 (/opt/ros/humble/share/tf2/cmake)
+[11.793s] -- Found tf2_ros: 0.25.8 (/opt/ros/humble/share/tf2_ros/cmake)
+[12.904s] -- Configuring done
+[13.203s] -- Generating done
+[13.241s] -- Build files have been written to: /userdata/dev_ws/build/imu_complementary_filter
+[13.323s] Invoked command in '/userdata/dev_ws/build/imu_complementary_filter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /userdata/dev_ws/src/origincar/imu_complementary_filter -DCMAKE_INSTALL_PREFIX=/userdata/dev_ws/install/imu_complementary_filter
+[13.332s] Invoking command in '/userdata/dev_ws/build/imu_complementary_filter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /userdata/dev_ws/build/imu_complementary_filter -- -j8 -l8
+[13.574s] [ 40%] [32mBuilding CXX object CMakeFiles/complementary_filter.dir/src/complementary_filter.cpp.o[0m
+[13.575s] [ 40%] [32mBuilding CXX object CMakeFiles/complementary_filter.dir/src/complementary_filter_ros.cpp.o[0m
+[124.927s] [ 60%] [32m[1mLinking CXX shared library libcomplementary_filter.so[0m
+[131.487s] [ 60%] Built target complementary_filter
+[131.580s] [ 80%] [32mBuilding CXX object CMakeFiles/complementary_filter_node.dir/src/complementary_filter_node.cpp.o[0m
+[149.709s] [100%] [32m[1mLinking CXX executable complementary_filter_node[0m
+[153.090s] [100%] Built target complementary_filter_node
+[153.139s] Invoked command in '/userdata/dev_ws/build/imu_complementary_filter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /userdata/dev_ws/build/imu_complementary_filter -- -j8 -l8
+[153.145s] Invoking command in '/userdata/dev_ws/build/imu_complementary_filter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /userdata/dev_ws/build/imu_complementary_filter
+[153.179s] -- Install configuration: ""
+[153.180s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/lib/libcomplementary_filter.so
+[153.256s] -- Set runtime path of "/userdata/dev_ws/install/imu_complementary_filter/lib/libcomplementary_filter.so" to ""
+[153.257s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/lib/imu_complementary_filter/complementary_filter_node
+[153.259s] -- Set runtime path of "/userdata/dev_ws/install/imu_complementary_filter/lib/imu_complementary_filter/complementary_filter_node" to ""
+[153.259s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/include
+[153.260s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/include/imu_complementary_filter
+[153.260s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/include/imu_complementary_filter/complementary_filter_ros.h
+[153.261s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/include/imu_complementary_filter/complementary_filter.h
+[153.262s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/launch
+[153.262s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/launch/complementary_filter.launch.py
+[153.263s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/config
+[153.263s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/config/filter_config.yaml
+[153.264s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/environment/library_path.sh
+[153.264s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/environment/library_path.dsv
+[153.265s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/ament_index/resource_index/package_run_dependencies/imu_complementary_filter
+[153.265s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/ament_index/resource_index/parent_prefix_path/imu_complementary_filter
+[153.266s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/environment/ament_prefix_path.sh
+[153.267s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/environment/ament_prefix_path.dsv
+[153.268s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/environment/path.sh
+[153.268s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/environment/path.dsv
+[153.269s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/local_setup.bash
+[153.270s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/local_setup.sh
+[153.270s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/local_setup.zsh
+[153.271s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/local_setup.dsv
+[153.272s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/package.dsv
+[153.273s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/ament_index/resource_index/packages/imu_complementary_filter
+[153.275s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/cmake/export_imu_complementary_filterExport.cmake
+[153.275s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/cmake/export_imu_complementary_filterExport-noconfig.cmake
+[153.276s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/cmake/ament_cmake_export_include_directories-extras.cmake
+[153.277s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/cmake/ament_cmake_export_libraries-extras.cmake
+[153.278s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/cmake/ament_cmake_export_targets-extras.cmake
+[153.278s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/cmake/imu_complementary_filterConfig.cmake
+[153.279s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/cmake/imu_complementary_filterConfig-version.cmake
+[153.279s] -- Installing: /userdata/dev_ws/install/imu_complementary_filter/share/imu_complementary_filter/package.xml
+[153.290s] Invoked command in '/userdata/dev_ws/build/imu_complementary_filter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /userdata/dev_ws/build/imu_complementary_filter

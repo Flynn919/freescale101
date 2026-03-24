@@ -1,0 +1,29 @@
+[01m[K/userdata/dev_ws/src/origincar/origincar_competition/src/origincar_competition.cpp:[m[K In member function ‘[01m[Kvoid CompleteControl::handleAiMsg(ai_msgs::msg::PerceptionTargets_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/userdata/dev_ws/src/origincar/origincar_competition/src/origincar_competition.cpp:405:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator<[m[K’ (operand types are ‘[01m[Krclcpp::Duration[m[K’ and ‘[01m[Kdouble[m[K’)
+  405 |             if([32m[Ktime_since_recovery_start[m[K[01;31m[K<[m[K[34m[K0.3[m[K)
+      |                [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~[m[K[01;31m[K^[m[K[34m[K~~~[m[K
+      |                [32m[K|[m[K                         [34m[K|[m[K
+      |                [32m[Krclcpp::Duration[m[K          [34m[Kdouble[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/userdata/dev_ws/src/origincar/origincar_competition/include/origincar_competition/origincar_competition.h:4[m[K,
+                 from [01m[K/userdata/dev_ws/src/origincar/origincar_competition/src/origincar_competition.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:81:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Duration::operator<(const rclcpp::Duration&) const[m[K’
+   81 |   [01;36m[Koperator[m[K<(const rclcpp::Duration & rhs) const;
+      |   [01;36m[K^~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:81:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kdouble[m[K’ to ‘[01m[Kconst rclcpp::Duration&[m[K’
+   81 |   operator<([01;36m[Kconst rclcpp::Duration & rhs[m[K) const;
+      |             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+gmake[2]: *** [CMakeFiles/origincar_competition.dir/build.make:76：CMakeFiles/origincar_competition.dir/src/origincar_competition.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/origincar_competition.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

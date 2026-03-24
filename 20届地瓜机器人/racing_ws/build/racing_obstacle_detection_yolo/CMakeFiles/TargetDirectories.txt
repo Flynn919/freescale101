@@ -1,0 +1,11 @@
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/uninstall.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/racing_obstacle_detection_yolo_uninstall.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/racing_obstacle_detection_yolo.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/avoid_obstacle.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/test.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/edit_cache.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/rebuild_cache.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/list_install_components.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/install.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/install/local.dir
+/userdata/racing_ws/build/racing_obstacle_detection_yolo/CMakeFiles/install/strip.dir

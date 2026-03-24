@@ -1,0 +1,71 @@
+[0.180s] Invoking command in '/userdata/dev_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /userdata/dev_ws/src/origincar/3rdparty/serial_ros2 -DCMAKE_INSTALL_PREFIX=/userdata/dev_ws/install/serial
+[4.315s] -- The C compiler identification is GNU 11.2.0
+[4.316s] -- The CXX compiler identification is GNU 11.2.0
+[4.317s] -- Detecting C compiler ABI info
+[4.317s] -- Detecting C compiler ABI info - done
+[4.318s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.319s] -- Detecting C compile features
+[4.320s] -- Detecting C compile features - done
+[4.320s] -- Detecting CXX compiler ABI info
+[4.321s] -- Detecting CXX compiler ABI info - done
+[4.322s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.322s] -- Detecting CXX compile features
+[4.323s] -- Detecting CXX compile features - done
+[4.324s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[4.325s] -- Found ament_cmake_core: 1.3.10 (/opt/ros/humble/share/ament_cmake_core/cmake)
+[4.325s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.662s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.711s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.138s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.885s] -- Configuring done
+[5.968s] -- Generating done
+[6.003s] -- Build files have been written to: /userdata/dev_ws/build/serial
+[6.209s] Invoked command in '/userdata/dev_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /userdata/dev_ws/src/origincar/3rdparty/serial_ros2 -DCMAKE_INSTALL_PREFIX=/userdata/dev_ws/install/serial
+[6.214s] Invoking command in '/userdata/dev_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /userdata/dev_ws/build/serial -- -j8 -l8
+[6.498s] [ 25%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[6.518s] [ 50%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[6.519s] [ 75%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[9.686s] [01m[K/userdata/dev_ws/src/origincar/3rdparty/serial_ros2/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::vector<std::__cxx11::basic_string<char> > glob(const std::vector<std::__cxx11::basic_string<char> >&)[m[K’:
+[9.687s] [01m[K/userdata/dev_ws/src/origincar/3rdparty/serial_ros2/src/impl/list_ports/list_ports_linux.cc:66:40:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[9.688s]    66 |     for(int path_index = 0; [01;35m[Kpath_index < glob_results.gl_pathc[m[K; path_index++)
+[9.689s]       |                             [01;35m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[9.690s] [01m[K/userdata/dev_ws/src/origincar/3rdparty/serial_ros2/src/impl/list_ports/list_ports_linux.cc:57:9:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kglob_retval[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[9.691s]    57 |     int [01;35m[Kglob_retval[m[K = glob(patterns[0].c_str(), 0, NULL, &glob_results);
+[9.691s]       |         [01;35m[K^~~~~~~~~~~[m[K
+[9.722s] [01m[K/userdata/dev_ws/src/origincar/3rdparty/serial_ros2/src/impl/list_ports/list_ports_linux.cc:[m[K In function ‘[01m[Kstd::string format(const char*, ...)[m[K’:
+[9.723s] [01m[K/userdata/dev_ws/src/origincar/3rdparty/serial_ros2/src/impl/list_ports/list_ports_linux.cc:246:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+[9.724s]   246 |         else if( [01;35m[Kreturn_value >= buffer_size_bytes[m[K )
+[9.725s]       |                  [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[11.010s] [100%] [32m[1mLinking CXX static library libserial.a[0m
+[11.226s] [100%] Built target serial
+[11.422s] Invoked command in '/userdata/dev_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /userdata/dev_ws/build/serial -- -j8 -l8
+[11.437s] Invoking command in '/userdata/dev_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /userdata/dev_ws/build/serial
+[11.444s] -- Install configuration: ""
+[11.445s] -- Installing: /userdata/dev_ws/install/serial/lib/libserial.a
+[11.448s] -- Installing: /userdata/dev_ws/install/serial/share/serial/environment/library_path.sh
+[11.449s] -- Installing: /userdata/dev_ws/install/serial/share/serial/environment/library_path.dsv
+[11.451s] -- Installing: /userdata/dev_ws/install/serial/include/serial
+[11.453s] -- Installing: /userdata/dev_ws/install/serial/include/serial/impl
+[11.454s] -- Installing: /userdata/dev_ws/install/serial/include/serial/impl/unix.h
+[11.455s] -- Installing: /userdata/dev_ws/install/serial/include/serial/impl/win.h
+[11.456s] -- Installing: /userdata/dev_ws/install/serial/include/serial/serial.h
+[11.458s] -- Installing: /userdata/dev_ws/install/serial/include/serial/v8stdint.h
+[11.461s] -- Installing: /userdata/dev_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[11.462s] -- Installing: /userdata/dev_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[11.463s] -- Installing: /userdata/dev_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[11.467s] -- Installing: /userdata/dev_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[11.469s] -- Installing: /userdata/dev_ws/install/serial/share/serial/environment/path.sh
+[11.471s] -- Installing: /userdata/dev_ws/install/serial/share/serial/environment/path.dsv
+[11.471s] -- Installing: /userdata/dev_ws/install/serial/share/serial/local_setup.bash
+[11.472s] -- Installing: /userdata/dev_ws/install/serial/share/serial/local_setup.sh
+[11.474s] -- Installing: /userdata/dev_ws/install/serial/share/serial/local_setup.zsh
+[11.475s] -- Installing: /userdata/dev_ws/install/serial/share/serial/local_setup.dsv
+[11.476s] -- Installing: /userdata/dev_ws/install/serial/share/serial/package.dsv
+[11.477s] -- Installing: /userdata/dev_ws/install/serial/share/ament_index/resource_index/packages/serial
+[11.477s] -- Installing: /userdata/dev_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[11.478s] -- Installing: /userdata/dev_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[11.479s] -- Installing: /userdata/dev_ws/install/serial/share/serial/cmake/ament_cmake_export_dependencies-extras.cmake
+[11.480s] -- Installing: /userdata/dev_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[11.480s] -- Installing: /userdata/dev_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[11.481s] -- Installing: /userdata/dev_ws/install/serial/share/serial/package.xml
+[11.532s] Invoked command in '/userdata/dev_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /userdata/dev_ws/build/serial

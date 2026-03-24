@@ -1,0 +1,1130 @@
+[0.000000] (-) TimerEvent: {}
+[0.001913] (racing_obstacle_detection_yolo) JobQueued: {'identifier': 'racing_obstacle_detection_yolo', 'dependencies': OrderedDict()}
+[0.002600] (racing_obstacle_detection_yolo) JobStarted: {'identifier': 'racing_obstacle_detection_yolo'}
+[0.038986] (racing_obstacle_detection_yolo) JobProgress: {'identifier': 'racing_obstacle_detection_yolo', 'progress': 'cmake'}
+[0.041035] (racing_obstacle_detection_yolo) Command: {'cmd': ['/usr/bin/cmake', '/userdata/racing_ws/src/racing_obstacle_detection_yolo', '-DCMAKE_INSTALL_PREFIX=/userdata/racing_ws/install/racing_obstacle_detection_yolo'], 'cwd': '/userdata/racing_ws/build/racing_obstacle_detection_yolo', 'env': OrderedDict([('USER', 'root'), ('SSH_CLIENT', '192.168.0.104 58765 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/userdata'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('TROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/userdata/racing_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/userdata/racing_ws/install/racing_obstacle_detection_yolo:/opt/tros/humble:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/userdata/racing_ws/build/racing_obstacle_detection_yolo'), ('SSH_CONNECTION', '192.168.0.104 58765 192.168.0.109 22'), ('PYTHONPATH', '/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/userdata/racing_ws/install/racing_obstacle_detection_yolo:/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[0.099019] (-) TimerEvent: {}
+[0.199981] (-) TimerEvent: {}
+[0.300957] (-) TimerEvent: {}
+[0.357548] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[0.401178] (-) TimerEvent: {}
+[0.502093] (-) TimerEvent: {}
+[0.603010] (-) TimerEvent: {}
+[0.699566] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[0.703121] (-) TimerEvent: {}
+[0.734183] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.803362] (-) TimerEvent: {}
+[0.904270] (-) TimerEvent: {}
+[1.005212] (-) TimerEvent: {}
+[1.106184] (-) TimerEvent: {}
+[1.108273] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.175050] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.176035] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.178028] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.193434] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.206355] (-) TimerEvent: {}
+[1.307152] (-) TimerEvent: {}
+[1.408022] (-) TimerEvent: {}
+[1.508951] (-) TimerEvent: {}
+[1.604686] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.609116] (-) TimerEvent: {}
+[1.683216] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.684393] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.686815] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.695575] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.709285] (-) TimerEvent: {}
+[1.810046] (-) TimerEvent: {}
+[1.910900] (-) TimerEvent: {}
+[2.011785] (-) TimerEvent: {}
+[2.112536] (-) TimerEvent: {}
+[2.213285] (-) TimerEvent: {}
+[2.314024] (-) TimerEvent: {}
+[2.414836] (-) TimerEvent: {}
+[2.515623] (-) TimerEvent: {}
+[2.603373] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.615847] (-) TimerEvent: {}
+[2.716619] (-) TimerEvent: {}
+[2.817349] (-) TimerEvent: {}
+[2.918082] (-) TimerEvent: {}
+[3.018962] (-) TimerEvent: {}
+[3.103855] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.119143] (-) TimerEvent: {}
+[3.220034] (-) TimerEvent: {}
+[3.288452] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.311990] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.320137] (-) TimerEvent: {}
+[3.353335] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.416674] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.420274] (-) TimerEvent: {}
+[3.501773] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.520406] (-) TimerEvent: {}
+[3.621133] (-) TimerEvent: {}
+[3.721878] (-) TimerEvent: {}
+[3.724601] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.735727] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.822038] (-) TimerEvent: {}
+[3.922850] (-) TimerEvent: {}
+[4.023677] (-) TimerEvent: {}
+[4.121715] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.123770] (-) TimerEvent: {}
+[4.224464] (-) TimerEvent: {}
+[4.244012] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[4.324627] (-) TimerEvent: {}
+[4.417549] (racing_obstacle_detection_yolo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.424742] (-) TimerEvent: {}
+[4.453232] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.524944] (-) TimerEvent: {}
+[4.625828] (-) TimerEvent: {}
+[4.726727] (-) TimerEvent: {}
+[4.827641] (-) TimerEvent: {}
+[4.852575] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.854207] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.927858] (-) TimerEvent: {}
+[5.028779] (-) TimerEvent: {}
+[5.129673] (-) TimerEvent: {}
+[5.217693] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[5.222585] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[5.229821] (-) TimerEvent: {}
+[5.330713] (-) TimerEvent: {}
+[5.431584] (-) TimerEvent: {}
+[5.518565] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[5.531744] (-) TimerEvent: {}
+[5.632553] (-) TimerEvent: {}
+[5.700346] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)\n'}
+[5.732714] (-) TimerEvent: {}
+[5.802621] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)\n'}
+[5.832876] (-) TimerEvent: {}
+[5.872638] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found dnn_node: 2.4.1 (/opt/tros/humble/share/dnn_node/cmake)\n'}
+[5.888021] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found hobot_cv: 2.3.0 (/opt/tros/humble/share/hobot_cv/cmake)\n'}
+[5.905893] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[5.933039] (-) TimerEvent: {}
+[5.964087] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[0mbuild platform X3\x1b[0m\n'}
+[5.965051] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[0mPREFIX_PATH is x3\x1b[0m\n'}
+[5.965554] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[0mSYS_ROOT is \x1b[0m\n'}
+[5.966003] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[0mhobot_cv_LIBRARIES is /opt/tros/humble/lib/libhobot_cv.so\x1b[0m\n'}
+[5.966431] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[0mupdate HOBOTCV_LIB_INSTALL_PATH as /opt/tros/humble/lib\x1b[0m\n'}
+[5.966857] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[0mHOBOTCV_LIB_INSTALL_PATH is /opt/tros/humble/lib\x1b[0m\n'}
+[6.033165] (-) TimerEvent: {}
+[6.133899] (-) TimerEvent: {}
+[6.234690] (-) TimerEvent: {}
+[6.335527] (-) TimerEvent: {}
+[6.398497] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.435743] (-) TimerEvent: {}
+[6.507593] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Generating done\n'}
+[6.535904] (-) TimerEvent: {}
+[6.546889] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Build files have been written to: /userdata/racing_ws/build/racing_obstacle_detection_yolo\n'}
+[6.618502] (racing_obstacle_detection_yolo) CommandEnded: {'returncode': 0}
+[6.621146] (racing_obstacle_detection_yolo) JobProgress: {'identifier': 'racing_obstacle_detection_yolo', 'progress': 'build'}
+[6.625035] (racing_obstacle_detection_yolo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/userdata/racing_ws/build/racing_obstacle_detection_yolo', '--', '-j8', '-l8'], 'cwd': '/userdata/racing_ws/build/racing_obstacle_detection_yolo', 'env': OrderedDict([('USER', 'root'), ('SSH_CLIENT', '192.168.0.104 58765 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/userdata'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('TROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/userdata/racing_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/userdata/racing_ws/install/racing_obstacle_detection_yolo:/opt/tros/humble:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/userdata/racing_ws/build/racing_obstacle_detection_yolo'), ('SSH_CONNECTION', '192.168.0.104 58765 192.168.0.109 22'), ('PYTHONPATH', '/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/userdata/racing_ws/install/racing_obstacle_detection_yolo:/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[6.636079] (-) TimerEvent: {}
+[6.736956] (-) TimerEvent: {}
+[6.837910] (-) TimerEvent: {}
+[6.846208] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/racing_obstacle_detection_yolo.dir/src/sample.cpp.o\x1b[0m\n'}
+[6.847331] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/racing_obstacle_detection_yolo.dir/src/parser.cpp.o\x1b[0m\n'}
+[6.848178] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/racing_obstacle_detection_yolo.dir/src/image_utils.cpp.o\x1b[0m\n'}
+[6.848961] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/avoid_obstacle.dir/src/avoid_obstacle.cpp.o\x1b[0m\n'}
+[6.938140] (-) TimerEvent: {}
+[7.039066] (-) TimerEvent: {}
+[7.139948] (-) TimerEvent: {}
+[7.240868] (-) TimerEvent: {}
+[7.341737] (-) TimerEvent: {}
+[7.442635] (-) TimerEvent: {}
+[7.543631] (-) TimerEvent: {}
+[7.644510] (-) TimerEvent: {}
+[7.745391] (-) TimerEvent: {}
+[7.846268] (-) TimerEvent: {}
+[7.947131] (-) TimerEvent: {}
+[8.048030] (-) TimerEvent: {}
+[8.148915] (-) TimerEvent: {}
+[8.249797] (-) TimerEvent: {}
+[8.350729] (-) TimerEvent: {}
+[8.451659] (-) TimerEvent: {}
+[8.552616] (-) TimerEvent: {}
+[8.653610] (-) TimerEvent: {}
+[8.754551] (-) TimerEvent: {}
+[8.855441] (-) TimerEvent: {}
+[8.956359] (-) TimerEvent: {}
+[9.057265] (-) TimerEvent: {}
+[9.158201] (-) TimerEvent: {}
+[9.259118] (-) TimerEvent: {}
+[9.360047] (-) TimerEvent: {}
+[9.461001] (-) TimerEvent: {}
+[9.561925] (-) TimerEvent: {}
+[9.662853] (-) TimerEvent: {}
+[9.763946] (-) TimerEvent: {}
+[9.864857] (-) TimerEvent: {}
+[9.965785] (-) TimerEvent: {}
+[10.066713] (-) TimerEvent: {}
+[10.167606] (-) TimerEvent: {}
+[10.268508] (-) TimerEvent: {}
+[10.369385] (-) TimerEvent: {}
+[10.470288] (-) TimerEvent: {}
+[10.571211] (-) TimerEvent: {}
+[10.672100] (-) TimerEvent: {}
+[10.772969] (-) TimerEvent: {}
+[10.873870] (-) TimerEvent: {}
+[10.974780] (-) TimerEvent: {}
+[11.075731] (-) TimerEvent: {}
+[11.176631] (-) TimerEvent: {}
+[11.277545] (-) TimerEvent: {}
+[11.378453] (-) TimerEvent: {}
+[11.479412] (-) TimerEvent: {}
+[11.580395] (-) TimerEvent: {}
+[11.681326] (-) TimerEvent: {}
+[11.782224] (-) TimerEvent: {}
+[11.883116] (-) TimerEvent: {}
+[11.984037] (-) TimerEvent: {}
+[12.084924] (-) TimerEvent: {}
+[12.185853] (-) TimerEvent: {}
+[12.286784] (-) TimerEvent: {}
+[12.387717] (-) TimerEvent: {}
+[12.488656] (-) TimerEvent: {}
+[12.589572] (-) TimerEvent: {}
+[12.690512] (-) TimerEvent: {}
+[12.791387] (-) TimerEvent: {}
+[12.892265] (-) TimerEvent: {}
+[12.993138] (-) TimerEvent: {}
+[13.094028] (-) TimerEvent: {}
+[13.194897] (-) TimerEvent: {}
+[13.295758] (-) TimerEvent: {}
+[13.396605] (-) TimerEvent: {}
+[13.497509] (-) TimerEvent: {}
+[13.598426] (-) TimerEvent: {}
+[13.699324] (-) TimerEvent: {}
+[13.800192] (-) TimerEvent: {}
+[13.901133] (-) TimerEvent: {}
+[14.002010] (-) TimerEvent: {}
+[14.102861] (-) TimerEvent: {}
+[14.203723] (-) TimerEvent: {}
+[14.304622] (-) TimerEvent: {}
+[14.405529] (-) TimerEvent: {}
+[14.506454] (-) TimerEvent: {}
+[14.607367] (-) TimerEvent: {}
+[14.708279] (-) TimerEvent: {}
+[14.809185] (-) TimerEvent: {}
+[14.910058] (-) TimerEvent: {}
+[15.010975] (-) TimerEvent: {}
+[15.111854] (-) TimerEvent: {}
+[15.212753] (-) TimerEvent: {}
+[15.313641] (-) TimerEvent: {}
+[15.414517] (-) TimerEvent: {}
+[15.515409] (-) TimerEvent: {}
+[15.616322] (-) TimerEvent: {}
+[15.717213] (-) TimerEvent: {}
+[15.818095] (-) TimerEvent: {}
+[15.918982] (-) TimerEvent: {}
+[16.019921] (-) TimerEvent: {}
+[16.120916] (-) TimerEvent: {}
+[16.221851] (-) TimerEvent: {}
+[16.322719] (-) TimerEvent: {}
+[16.423626] (-) TimerEvent: {}
+[16.524543] (-) TimerEvent: {}
+[16.625452] (-) TimerEvent: {}
+[16.726334] (-) TimerEvent: {}
+[16.827198] (-) TimerEvent: {}
+[16.928092] (-) TimerEvent: {}
+[17.028973] (-) TimerEvent: {}
+[17.129882] (-) TimerEvent: {}
+[17.230811] (-) TimerEvent: {}
+[17.331709] (-) TimerEvent: {}
+[17.432629] (-) TimerEvent: {}
+[17.533557] (-) TimerEvent: {}
+[17.634462] (-) TimerEvent: {}
+[17.735366] (-) TimerEvent: {}
+[17.836245] (-) TimerEvent: {}
+[17.937112] (-) TimerEvent: {}
+[18.037997] (-) TimerEvent: {}
+[18.138892] (-) TimerEvent: {}
+[18.239796] (-) TimerEvent: {}
+[18.340722] (-) TimerEvent: {}
+[18.441604] (-) TimerEvent: {}
+[18.542499] (-) TimerEvent: {}
+[18.643417] (-) TimerEvent: {}
+[18.744294] (-) TimerEvent: {}
+[18.845136] (-) TimerEvent: {}
+[18.945994] (-) TimerEvent: {}
+[19.046855] (-) TimerEvent: {}
+[19.147730] (-) TimerEvent: {}
+[19.248621] (-) TimerEvent: {}
+[19.349510] (-) TimerEvent: {}
+[19.450405] (-) TimerEvent: {}
+[19.551270] (-) TimerEvent: {}
+[19.652147] (-) TimerEvent: {}
+[19.753029] (-) TimerEvent: {}
+[19.853918] (-) TimerEvent: {}
+[19.954820] (-) TimerEvent: {}
+[20.055705] (-) TimerEvent: {}
+[20.156634] (-) TimerEvent: {}
+[20.257528] (-) TimerEvent: {}
+[20.358386] (-) TimerEvent: {}
+[20.459283] (-) TimerEvent: {}
+[20.560189] (-) TimerEvent: {}
+[20.661165] (-) TimerEvent: {}
+[20.762207] (-) TimerEvent: {}
+[20.863173] (-) TimerEvent: {}
+[20.964206] (-) TimerEvent: {}
+[21.065167] (-) TimerEvent: {}
+[21.166148] (-) TimerEvent: {}
+[21.267151] (-) TimerEvent: {}
+[21.368145] (-) TimerEvent: {}
+[21.469140] (-) TimerEvent: {}
+[21.570153] (-) TimerEvent: {}
+[21.671084] (-) TimerEvent: {}
+[21.771998] (-) TimerEvent: {}
+[21.872882] (-) TimerEvent: {}
+[21.973751] (-) TimerEvent: {}
+[22.074639] (-) TimerEvent: {}
+[22.175552] (-) TimerEvent: {}
+[22.276448] (-) TimerEvent: {}
+[22.377349] (-) TimerEvent: {}
+[22.478249] (-) TimerEvent: {}
+[22.579144] (-) TimerEvent: {}
+[22.680074] (-) TimerEvent: {}
+[22.780979] (-) TimerEvent: {}
+[22.881869] (-) TimerEvent: {}
+[22.982795] (-) TimerEvent: {}
+[23.083698] (-) TimerEvent: {}
+[23.184568] (-) TimerEvent: {}
+[23.285436] (-) TimerEvent: {}
+[23.386293] (-) TimerEvent: {}
+[23.487179] (-) TimerEvent: {}
+[23.588124] (-) TimerEvent: {}
+[23.689099] (-) TimerEvent: {}
+[23.789999] (-) TimerEvent: {}
+[23.890935] (-) TimerEvent: {}
+[23.991853] (-) TimerEvent: {}
+[24.092797] (-) TimerEvent: {}
+[24.193665] (-) TimerEvent: {}
+[24.294542] (-) TimerEvent: {}
+[24.395434] (-) TimerEvent: {}
+[24.496336] (-) TimerEvent: {}
+[24.597265] (-) TimerEvent: {}
+[24.698185] (-) TimerEvent: {}
+[24.799099] (-) TimerEvent: {}
+[24.899983] (-) TimerEvent: {}
+[25.000909] (-) TimerEvent: {}
+[25.101823] (-) TimerEvent: {}
+[25.202753] (-) TimerEvent: {}
+[25.303637] (-) TimerEvent: {}
+[25.404531] (-) TimerEvent: {}
+[25.505473] (-) TimerEvent: {}
+[25.606399] (-) TimerEvent: {}
+[25.707318] (-) TimerEvent: {}
+[25.808204] (-) TimerEvent: {}
+[25.909112] (-) TimerEvent: {}
+[26.010043] (-) TimerEvent: {}
+[26.110968] (-) TimerEvent: {}
+[26.211856] (-) TimerEvent: {}
+[26.312726] (-) TimerEvent: {}
+[26.413625] (-) TimerEvent: {}
+[26.514580] (-) TimerEvent: {}
+[26.615652] (-) TimerEvent: {}
+[26.716590] (-) TimerEvent: {}
+[26.817471] (-) TimerEvent: {}
+[26.918339] (-) TimerEvent: {}
+[27.019244] (-) TimerEvent: {}
+[27.120123] (-) TimerEvent: {}
+[27.221067] (-) TimerEvent: {}
+[27.321955] (-) TimerEvent: {}
+[27.422842] (-) TimerEvent: {}
+[27.523747] (-) TimerEvent: {}
+[27.624641] (-) TimerEvent: {}
+[27.725526] (-) TimerEvent: {}
+[27.826388] (-) TimerEvent: {}
+[27.927282] (-) TimerEvent: {}
+[28.028175] (-) TimerEvent: {}
+[28.129021] (-) TimerEvent: {}
+[28.229830] (-) TimerEvent: {}
+[28.330678] (-) TimerEvent: {}
+[28.431513] (-) TimerEvent: {}
+[28.532396] (-) TimerEvent: {}
+[28.633324] (-) TimerEvent: {}
+[28.734289] (-) TimerEvent: {}
+[28.835199] (-) TimerEvent: {}
+[28.936094] (-) TimerEvent: {}
+[29.036962] (-) TimerEvent: {}
+[29.137812] (-) TimerEvent: {}
+[29.238688] (-) TimerEvent: {}
+[29.339562] (-) TimerEvent: {}
+[29.440427] (-) TimerEvent: {}
+[29.541307] (-) TimerEvent: {}
+[29.642161] (-) TimerEvent: {}
+[29.743013] (-) TimerEvent: {}
+[29.843868] (-) TimerEvent: {}
+[29.944731] (-) TimerEvent: {}
+[30.045573] (-) TimerEvent: {}
+[30.146374] (-) TimerEvent: {}
+[30.247186] (-) TimerEvent: {}
+[30.347993] (-) TimerEvent: {}
+[30.448826] (-) TimerEvent: {}
+[30.549639] (-) TimerEvent: {}
+[30.650488] (-) TimerEvent: {}
+[30.751319] (-) TimerEvent: {}
+[30.852156] (-) TimerEvent: {}
+[30.953003] (-) TimerEvent: {}
+[31.053842] (-) TimerEvent: {}
+[31.154680] (-) TimerEvent: {}
+[31.255540] (-) TimerEvent: {}
+[31.356408] (-) TimerEvent: {}
+[31.457280] (-) TimerEvent: {}
+[31.558168] (-) TimerEvent: {}
+[31.659020] (-) TimerEvent: {}
+[31.759862] (-) TimerEvent: {}
+[31.778201] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:201:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmissing initializer for member \xe2\x80\x98\x1b[01m\x1b[Khobot::dnn_node::racing_obstacle_detection::PTQYolo5Config::dequantize_scale\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wmissing-field-initializers\x1b[m\x1b[K]\n'}
+[31.778998] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  201 |     {"line","zt"}\x1b[01;35m\x1b[K}\x1b[m\x1b[K;\n'}
+[31.779492] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[31.860039] (-) TimerEvent: {}
+[31.942342] (racing_obstacle_detection_yolo) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[31.943440] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[31.943963] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[31.944428] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[31.944865] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[31.945289] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[31.945710] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[31.946130] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[31.946547] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[31.947015] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[31.947433] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[31.947850] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[31.948264] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/tros/humble/include/dnn_node/dnn_node.h:22\x1b[m\x1b[K,\n'}
+[31.948680] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:19\x1b[m\x1b[K:\n'}
+[31.949097] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ObstacleDetectionNode::FeedHbmImg(hbm_img_msgs::msg::HbmMsg1080P_<std::allocator<void> >::ConstSharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[31.949523] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:299:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kstd::array<unsigned char, 12>::const_pointer\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst unsigned char*\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[31.949961] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  299 |                  \x1b[01;35m\x1b[K"Only support nv12 img encoding! Using hobot codec to process "\x1b[m\x1b[K\n'}
+[31.950447] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[31.950885] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  300 | \x1b[01;35m\x1b[K                 "%d encoding img."\x1b[m\x1b[K,\n'}
+[31.951306] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[31.951778] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  301 |                  \x1b[32m\x1b[Kimg_msg->encoding.data()\x1b[m\x1b[K);\n'}
+[31.952203] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[31.952624] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                                        \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[31.953044] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                                        \x1b[32m\x1b[Kstd::array<unsigned char, 12>::const_pointer {aka const unsigned char*}\x1b[m\x1b[K\n'}
+[31.953467] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:300:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[31.953891] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  300 |                  "\x1b[01;36m\x1b[K%d\x1b[m\x1b[K encoding img.",\n'}
+[31.954311] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[31.954732] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[31.955156] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[31.955574] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                   \x1b[32m\x1b[K%hhn\x1b[m\x1b[K\n'}
+[31.960193] (-) TimerEvent: {}
+[32.061074] (-) TimerEvent: {}
+[32.161931] (-) TimerEvent: {}
+[32.184561] (racing_obstacle_detection_yolo) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[32.185612] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[32.186152] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[32.186669] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[32.187130] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[32.187619] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[32.188054] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[32.188484] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[32.188909] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[32.189333] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[32.189761] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[32.190185] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:23\x1b[m\x1b[K,\n'}
+[32.190676] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/tros/humble/include/dnn_node/dnn_node.h:22\x1b[m\x1b[K,\n'}
+[32.191112] (racing_obstacle_detection_yolo) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:19\x1b[m\x1b[K:\n'}
+[32.191584] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int ObstacleDetectionNode::PostProcess(const std::shared_ptr<hobot::dnn_node::DnnNodeOutput>&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[32.192018] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:488:19:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 8 has type \xe2\x80\x98\x1b[01m\x1b[Klong int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[32.192456] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  488 |                   \x1b[01;35m\x1b[K"input fps: %.2f, out fps: %.2f, infer time ms: %d, "\x1b[m\x1b[K\n'}
+[32.192924] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[32.193351] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  489 | \x1b[01;35m\x1b[K                  "post process time ms: %d"\x1b[m\x1b[K,\n'}
+[32.193773] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[32.194194] (racing_obstacle_detection_yolo) StderrLine: {'line': b'......\n'}
+[32.194612] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  493 |                   \x1b[32m\x1b[Kinterval\x1b[m\x1b[K);\n'}
+[32.195030] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                   \x1b[32m\x1b[K~~~~~~~~\x1b[m\x1b[K\n'}
+[32.195446] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                   \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[32.195862] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                   \x1b[32m\x1b[Klong int\x1b[m\x1b[K\n'}
+[32.196276] (racing_obstacle_detection_yolo) StderrLine: {'line': b'\x1b[01m\x1b[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:489:43:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[32.196697] (racing_obstacle_detection_yolo) StderrLine: {'line': b'  489 |                   "post process time ms: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K",\n'}
+[32.197111] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                                          \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[32.197527] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                                           \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[32.197942] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                                           \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[32.198355] (racing_obstacle_detection_yolo) StderrLine: {'line': b'      |                                          \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[32.262135] (-) TimerEvent: {}
+[32.363042] (-) TimerEvent: {}
+[32.463932] (-) TimerEvent: {}
+[32.564812] (-) TimerEvent: {}
+[32.665647] (-) TimerEvent: {}
+[32.766503] (-) TimerEvent: {}
+[32.867341] (-) TimerEvent: {}
+[32.968180] (-) TimerEvent: {}
+[33.069039] (-) TimerEvent: {}
+[33.169879] (-) TimerEvent: {}
+[33.270763] (-) TimerEvent: {}
+[33.371637] (-) TimerEvent: {}
+[33.472535] (-) TimerEvent: {}
+[33.573431] (-) TimerEvent: {}
+[33.674295] (-) TimerEvent: {}
+[33.775173] (-) TimerEvent: {}
+[33.876025] (-) TimerEvent: {}
+[33.976874] (-) TimerEvent: {}
+[34.077740] (-) TimerEvent: {}
+[34.178575] (-) TimerEvent: {}
+[34.279409] (-) TimerEvent: {}
+[34.380269] (-) TimerEvent: {}
+[34.481123] (-) TimerEvent: {}
+[34.581959] (-) TimerEvent: {}
+[34.682798] (-) TimerEvent: {}
+[34.785111] (-) TimerEvent: {}
+[34.885962] (-) TimerEvent: {}
+[34.986804] (-) TimerEvent: {}
+[35.087659] (-) TimerEvent: {}
+[35.188526] (-) TimerEvent: {}
+[35.289346] (-) TimerEvent: {}
+[35.390199] (-) TimerEvent: {}
+[35.491112] (-) TimerEvent: {}
+[35.591997] (-) TimerEvent: {}
+[35.692838] (-) TimerEvent: {}
+[35.793658] (-) TimerEvent: {}
+[35.894487] (-) TimerEvent: {}
+[35.995309] (-) TimerEvent: {}
+[36.096136] (-) TimerEvent: {}
+[36.197003] (-) TimerEvent: {}
+[36.297852] (-) TimerEvent: {}
+[36.398663] (-) TimerEvent: {}
+[36.499497] (-) TimerEvent: {}
+[36.600413] (-) TimerEvent: {}
+[36.701228] (-) TimerEvent: {}
+[36.802055] (-) TimerEvent: {}
+[36.902871] (-) TimerEvent: {}
+[37.003685] (-) TimerEvent: {}
+[37.104506] (-) TimerEvent: {}
+[37.205373] (-) TimerEvent: {}
+[37.306234] (-) TimerEvent: {}
+[37.407106] (-) TimerEvent: {}
+[37.507989] (-) TimerEvent: {}
+[37.608864] (-) TimerEvent: {}
+[37.709685] (-) TimerEvent: {}
+[37.810515] (-) TimerEvent: {}
+[37.911353] (-) TimerEvent: {}
+[38.012181] (-) TimerEvent: {}
+[38.113040] (-) TimerEvent: {}
+[38.213864] (-) TimerEvent: {}
+[38.314677] (-) TimerEvent: {}
+[38.415490] (-) TimerEvent: {}
+[38.516330] (-) TimerEvent: {}
+[38.617218] (-) TimerEvent: {}
+[38.718050] (-) TimerEvent: {}
+[38.818861] (-) TimerEvent: {}
+[38.919702] (-) TimerEvent: {}
+[39.020621] (-) TimerEvent: {}
+[39.121497] (-) TimerEvent: {}
+[39.222361] (-) TimerEvent: {}
+[39.323196] (-) TimerEvent: {}
+[39.424055] (-) TimerEvent: {}
+[39.524937] (-) TimerEvent: {}
+[39.625845] (-) TimerEvent: {}
+[39.726796] (-) TimerEvent: {}
+[39.827757] (-) TimerEvent: {}
+[39.928665] (-) TimerEvent: {}
+[40.029568] (-) TimerEvent: {}
+[40.130548] (-) TimerEvent: {}
+[40.231555] (-) TimerEvent: {}
+[40.332488] (-) TimerEvent: {}
+[40.433373] (-) TimerEvent: {}
+[40.534261] (-) TimerEvent: {}
+[40.635142] (-) TimerEvent: {}
+[40.736067] (-) TimerEvent: {}
+[40.837137] (-) TimerEvent: {}
+[40.938092] (-) TimerEvent: {}
+[41.039030] (-) TimerEvent: {}
+[41.139940] (-) TimerEvent: {}
+[41.240914] (-) TimerEvent: {}
+[41.341832] (-) TimerEvent: {}
+[41.442771] (-) TimerEvent: {}
+[41.543749] (-) TimerEvent: {}
+[41.644680] (-) TimerEvent: {}
+[41.745616] (-) TimerEvent: {}
+[41.846526] (-) TimerEvent: {}
+[41.947442] (-) TimerEvent: {}
+[42.048388] (-) TimerEvent: {}
+[42.149284] (-) TimerEvent: {}
+[42.250209] (-) TimerEvent: {}
+[42.351205] (-) TimerEvent: {}
+[42.452095] (-) TimerEvent: {}
+[42.553022] (-) TimerEvent: {}
+[42.653928] (-) TimerEvent: {}
+[42.754864] (-) TimerEvent: {}
+[42.855776] (-) TimerEvent: {}
+[42.956709] (-) TimerEvent: {}
+[43.057598] (-) TimerEvent: {}
+[43.158533] (-) TimerEvent: {}
+[43.259466] (-) TimerEvent: {}
+[43.360413] (-) TimerEvent: {}
+[43.461340] (-) TimerEvent: {}
+[43.562259] (-) TimerEvent: {}
+[43.663181] (-) TimerEvent: {}
+[43.764099] (-) TimerEvent: {}
+[43.864982] (-) TimerEvent: {}
+[43.965871] (-) TimerEvent: {}
+[44.066742] (-) TimerEvent: {}
+[44.167599] (-) TimerEvent: {}
+[44.268476] (-) TimerEvent: {}
+[44.369345] (-) TimerEvent: {}
+[44.470270] (-) TimerEvent: {}
+[44.571160] (-) TimerEvent: {}
+[44.672089] (-) TimerEvent: {}
+[44.784444] (-) TimerEvent: {}
+[44.885429] (-) TimerEvent: {}
+[44.986383] (-) TimerEvent: {}
+[45.087315] (-) TimerEvent: {}
+[45.188289] (-) TimerEvent: {}
+[45.289248] (-) TimerEvent: {}
+[45.390207] (-) TimerEvent: {}
+[45.491215] (-) TimerEvent: {}
+[45.592229] (-) TimerEvent: {}
+[45.693288] (-) TimerEvent: {}
+[45.794301] (-) TimerEvent: {}
+[45.895278] (-) TimerEvent: {}
+[45.996305] (-) TimerEvent: {}
+[46.097313] (-) TimerEvent: {}
+[46.198261] (-) TimerEvent: {}
+[46.299177] (-) TimerEvent: {}
+[46.400094] (-) TimerEvent: {}
+[46.501037] (-) TimerEvent: {}
+[46.601929] (-) TimerEvent: {}
+[46.702791] (-) TimerEvent: {}
+[46.803671] (-) TimerEvent: {}
+[46.904525] (-) TimerEvent: {}
+[47.005432] (-) TimerEvent: {}
+[47.106331] (-) TimerEvent: {}
+[47.207211] (-) TimerEvent: {}
+[47.308103] (-) TimerEvent: {}
+[47.408961] (-) TimerEvent: {}
+[47.509810] (-) TimerEvent: {}
+[47.610705] (-) TimerEvent: {}
+[47.711575] (-) TimerEvent: {}
+[47.812465] (-) TimerEvent: {}
+[47.913320] (-) TimerEvent: {}
+[48.014199] (-) TimerEvent: {}
+[48.115102] (-) TimerEvent: {}
+[48.215965] (-) TimerEvent: {}
+[48.316844] (-) TimerEvent: {}
+[48.417710] (-) TimerEvent: {}
+[48.518637] (-) TimerEvent: {}
+[48.619513] (-) TimerEvent: {}
+[48.720414] (-) TimerEvent: {}
+[48.821241] (-) TimerEvent: {}
+[48.922089] (-) TimerEvent: {}
+[49.022952] (-) TimerEvent: {}
+[49.123840] (-) TimerEvent: {}
+[49.224701] (-) TimerEvent: {}
+[49.325572] (-) TimerEvent: {}
+[49.426435] (-) TimerEvent: {}
+[49.527291] (-) TimerEvent: {}
+[49.628149] (-) TimerEvent: {}
+[49.729017] (-) TimerEvent: {}
+[49.829861] (-) TimerEvent: {}
+[49.930744] (-) TimerEvent: {}
+[50.031626] (-) TimerEvent: {}
+[50.132512] (-) TimerEvent: {}
+[50.233393] (-) TimerEvent: {}
+[50.334272] (-) TimerEvent: {}
+[50.435140] (-) TimerEvent: {}
+[50.535989] (-) TimerEvent: {}
+[50.636852] (-) TimerEvent: {}
+[50.737738] (-) TimerEvent: {}
+[50.838621] (-) TimerEvent: {}
+[50.939518] (-) TimerEvent: {}
+[51.040437] (-) TimerEvent: {}
+[51.141326] (-) TimerEvent: {}
+[51.242210] (-) TimerEvent: {}
+[51.343113] (-) TimerEvent: {}
+[51.444013] (-) TimerEvent: {}
+[51.544887] (-) TimerEvent: {}
+[51.645758] (-) TimerEvent: {}
+[51.746619] (-) TimerEvent: {}
+[51.847486] (-) TimerEvent: {}
+[51.948361] (-) TimerEvent: {}
+[52.049233] (-) TimerEvent: {}
+[52.150102] (-) TimerEvent: {}
+[52.251236] (-) TimerEvent: {}
+[52.352107] (-) TimerEvent: {}
+[52.452972] (-) TimerEvent: {}
+[52.553831] (-) TimerEvent: {}
+[52.654708] (-) TimerEvent: {}
+[52.755570] (-) TimerEvent: {}
+[52.856413] (-) TimerEvent: {}
+[52.957292] (-) TimerEvent: {}
+[53.058154] (-) TimerEvent: {}
+[53.159012] (-) TimerEvent: {}
+[53.259897] (-) TimerEvent: {}
+[53.360821] (-) TimerEvent: {}
+[53.461758] (-) TimerEvent: {}
+[53.562584] (-) TimerEvent: {}
+[53.663409] (-) TimerEvent: {}
+[53.764255] (-) TimerEvent: {}
+[53.865113] (-) TimerEvent: {}
+[53.965959] (-) TimerEvent: {}
+[54.066807] (-) TimerEvent: {}
+[54.167665] (-) TimerEvent: {}
+[54.268512] (-) TimerEvent: {}
+[54.369351] (-) TimerEvent: {}
+[54.470194] (-) TimerEvent: {}
+[54.571083] (-) TimerEvent: {}
+[54.671924] (-) TimerEvent: {}
+[54.772852] (-) TimerEvent: {}
+[54.873693] (-) TimerEvent: {}
+[54.974544] (-) TimerEvent: {}
+[55.075394] (-) TimerEvent: {}
+[55.176226] (-) TimerEvent: {}
+[55.277056] (-) TimerEvent: {}
+[55.377878] (-) TimerEvent: {}
+[55.478707] (-) TimerEvent: {}
+[55.579519] (-) TimerEvent: {}
+[55.680377] (-) TimerEvent: {}
+[55.781218] (-) TimerEvent: {}
+[55.882061] (-) TimerEvent: {}
+[55.982916] (-) TimerEvent: {}
+[56.083748] (-) TimerEvent: {}
+[56.184607] (-) TimerEvent: {}
+[56.285454] (-) TimerEvent: {}
+[56.386316] (-) TimerEvent: {}
+[56.487221] (-) TimerEvent: {}
+[56.588096] (-) TimerEvent: {}
+[56.688979] (-) TimerEvent: {}
+[56.789858] (-) TimerEvent: {}
+[56.890773] (-) TimerEvent: {}
+[56.991648] (-) TimerEvent: {}
+[57.092545] (-) TimerEvent: {}
+[57.193431] (-) TimerEvent: {}
+[57.294297] (-) TimerEvent: {}
+[57.395190] (-) TimerEvent: {}
+[57.496118] (-) TimerEvent: {}
+[57.596968] (-) TimerEvent: {}
+[57.697823] (-) TimerEvent: {}
+[57.798740] (-) TimerEvent: {}
+[57.899592] (-) TimerEvent: {}
+[58.000463] (-) TimerEvent: {}
+[58.101335] (-) TimerEvent: {}
+[58.202189] (-) TimerEvent: {}
+[58.303025] (-) TimerEvent: {}
+[58.403854] (-) TimerEvent: {}
+[58.504695] (-) TimerEvent: {}
+[58.605521] (-) TimerEvent: {}
+[58.706356] (-) TimerEvent: {}
+[58.807214] (-) TimerEvent: {}
+[58.908085] (-) TimerEvent: {}
+[59.008930] (-) TimerEvent: {}
+[59.109764] (-) TimerEvent: {}
+[59.210610] (-) TimerEvent: {}
+[59.311421] (-) TimerEvent: {}
+[59.412274] (-) TimerEvent: {}
+[59.513127] (-) TimerEvent: {}
+[59.613992] (-) TimerEvent: {}
+[59.714848] (-) TimerEvent: {}
+[59.815702] (-) TimerEvent: {}
+[59.916533] (-) TimerEvent: {}
+[60.017431] (-) TimerEvent: {}
+[60.118253] (-) TimerEvent: {}
+[60.219113] (-) TimerEvent: {}
+[60.319991] (-) TimerEvent: {}
+[60.420904] (-) TimerEvent: {}
+[60.521791] (-) TimerEvent: {}
+[60.622723] (-) TimerEvent: {}
+[60.723604] (-) TimerEvent: {}
+[60.824503] (-) TimerEvent: {}
+[60.925443] (-) TimerEvent: {}
+[61.026380] (-) TimerEvent: {}
+[61.127250] (-) TimerEvent: {}
+[61.228137] (-) TimerEvent: {}
+[61.328983] (-) TimerEvent: {}
+[61.429816] (-) TimerEvent: {}
+[61.530728] (-) TimerEvent: {}
+[61.631595] (-) TimerEvent: {}
+[61.732464] (-) TimerEvent: {}
+[61.833366] (-) TimerEvent: {}
+[61.934212] (-) TimerEvent: {}
+[62.035068] (-) TimerEvent: {}
+[62.135942] (-) TimerEvent: {}
+[62.236810] (-) TimerEvent: {}
+[62.335502] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable avoid_obstacle\x1b[0m\n'}
+[62.336913] (-) TimerEvent: {}
+[62.437666] (-) TimerEvent: {}
+[62.538562] (-) TimerEvent: {}
+[62.639494] (-) TimerEvent: {}
+[62.740434] (-) TimerEvent: {}
+[62.841339] (-) TimerEvent: {}
+[62.942278] (-) TimerEvent: {}
+[63.043176] (-) TimerEvent: {}
+[63.144040] (-) TimerEvent: {}
+[63.244898] (-) TimerEvent: {}
+[63.345727] (-) TimerEvent: {}
+[63.446678] (-) TimerEvent: {}
+[63.547554] (-) TimerEvent: {}
+[63.648395] (-) TimerEvent: {}
+[63.749279] (-) TimerEvent: {}
+[63.850158] (-) TimerEvent: {}
+[63.951181] (-) TimerEvent: {}
+[64.052051] (-) TimerEvent: {}
+[64.152878] (-) TimerEvent: {}
+[64.253718] (-) TimerEvent: {}
+[64.354510] (-) TimerEvent: {}
+[64.455358] (-) TimerEvent: {}
+[64.556232] (-) TimerEvent: {}
+[64.657054] (-) TimerEvent: {}
+[64.757920] (-) TimerEvent: {}
+[64.858728] (-) TimerEvent: {}
+[64.959543] (-) TimerEvent: {}
+[65.060378] (-) TimerEvent: {}
+[65.161184] (-) TimerEvent: {}
+[65.261973] (-) TimerEvent: {}
+[65.362772] (-) TimerEvent: {}
+[65.463631] (-) TimerEvent: {}
+[65.564554] (-) TimerEvent: {}
+[65.665506] (-) TimerEvent: {}
+[65.698682] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[ 83%] Built target avoid_obstacle\n'}
+[65.765711] (-) TimerEvent: {}
+[65.866547] (-) TimerEvent: {}
+[65.967390] (-) TimerEvent: {}
+[66.068182] (-) TimerEvent: {}
+[66.168975] (-) TimerEvent: {}
+[66.269753] (-) TimerEvent: {}
+[66.370553] (-) TimerEvent: {}
+[66.471330] (-) TimerEvent: {}
+[66.572142] (-) TimerEvent: {}
+[66.672934] (-) TimerEvent: {}
+[66.773753] (-) TimerEvent: {}
+[66.874521] (-) TimerEvent: {}
+[66.975291] (-) TimerEvent: {}
+[67.076074] (-) TimerEvent: {}
+[67.176874] (-) TimerEvent: {}
+[67.277672] (-) TimerEvent: {}
+[67.378470] (-) TimerEvent: {}
+[67.479256] (-) TimerEvent: {}
+[67.580052] (-) TimerEvent: {}
+[67.680883] (-) TimerEvent: {}
+[67.781651] (-) TimerEvent: {}
+[67.882478] (-) TimerEvent: {}
+[67.983320] (-) TimerEvent: {}
+[68.084172] (-) TimerEvent: {}
+[68.184974] (-) TimerEvent: {}
+[68.285761] (-) TimerEvent: {}
+[68.386545] (-) TimerEvent: {}
+[68.487343] (-) TimerEvent: {}
+[68.588136] (-) TimerEvent: {}
+[68.688936] (-) TimerEvent: {}
+[68.789740] (-) TimerEvent: {}
+[68.890554] (-) TimerEvent: {}
+[68.991351] (-) TimerEvent: {}
+[69.092148] (-) TimerEvent: {}
+[69.192939] (-) TimerEvent: {}
+[69.293725] (-) TimerEvent: {}
+[69.394507] (-) TimerEvent: {}
+[69.495284] (-) TimerEvent: {}
+[69.596071] (-) TimerEvent: {}
+[69.696877] (-) TimerEvent: {}
+[69.797702] (-) TimerEvent: {}
+[69.898515] (-) TimerEvent: {}
+[69.999310] (-) TimerEvent: {}
+[70.100108] (-) TimerEvent: {}
+[70.200940] (-) TimerEvent: {}
+[70.301733] (-) TimerEvent: {}
+[70.402546] (-) TimerEvent: {}
+[70.503354] (-) TimerEvent: {}
+[70.604182] (-) TimerEvent: {}
+[70.704971] (-) TimerEvent: {}
+[70.805744] (-) TimerEvent: {}
+[70.906524] (-) TimerEvent: {}
+[71.007314] (-) TimerEvent: {}
+[71.108103] (-) TimerEvent: {}
+[71.208896] (-) TimerEvent: {}
+[71.309668] (-) TimerEvent: {}
+[71.410476] (-) TimerEvent: {}
+[71.511281] (-) TimerEvent: {}
+[71.612068] (-) TimerEvent: {}
+[71.712869] (-) TimerEvent: {}
+[71.813657] (-) TimerEvent: {}
+[71.914455] (-) TimerEvent: {}
+[72.015272] (-) TimerEvent: {}
+[72.116057] (-) TimerEvent: {}
+[72.216845] (-) TimerEvent: {}
+[72.317634] (-) TimerEvent: {}
+[72.418441] (-) TimerEvent: {}
+[72.519281] (-) TimerEvent: {}
+[72.620114] (-) TimerEvent: {}
+[72.720987] (-) TimerEvent: {}
+[72.821797] (-) TimerEvent: {}
+[72.922628] (-) TimerEvent: {}
+[73.023469] (-) TimerEvent: {}
+[73.124313] (-) TimerEvent: {}
+[73.225163] (-) TimerEvent: {}
+[73.325956] (-) TimerEvent: {}
+[73.426771] (-) TimerEvent: {}
+[73.527619] (-) TimerEvent: {}
+[73.628433] (-) TimerEvent: {}
+[73.729244] (-) TimerEvent: {}
+[73.830087] (-) TimerEvent: {}
+[73.930960] (-) TimerEvent: {}
+[74.031817] (-) TimerEvent: {}
+[74.132660] (-) TimerEvent: {}
+[74.233457] (-) TimerEvent: {}
+[74.334318] (-) TimerEvent: {}
+[74.435131] (-) TimerEvent: {}
+[74.535958] (-) TimerEvent: {}
+[74.636798] (-) TimerEvent: {}
+[74.737625] (-) TimerEvent: {}
+[74.838416] (-) TimerEvent: {}
+[74.939215] (-) TimerEvent: {}
+[75.040026] (-) TimerEvent: {}
+[75.140910] (-) TimerEvent: {}
+[75.241736] (-) TimerEvent: {}
+[75.342558] (-) TimerEvent: {}
+[75.443354] (-) TimerEvent: {}
+[75.544204] (-) TimerEvent: {}
+[75.645035] (-) TimerEvent: {}
+[75.745851] (-) TimerEvent: {}
+[75.846666] (-) TimerEvent: {}
+[75.947500] (-) TimerEvent: {}
+[76.048348] (-) TimerEvent: {}
+[76.149167] (-) TimerEvent: {}
+[76.249978] (-) TimerEvent: {}
+[76.350841] (-) TimerEvent: {}
+[76.451696] (-) TimerEvent: {}
+[76.552576] (-) TimerEvent: {}
+[76.653460] (-) TimerEvent: {}
+[76.754327] (-) TimerEvent: {}
+[76.855145] (-) TimerEvent: {}
+[76.955954] (-) TimerEvent: {}
+[77.056813] (-) TimerEvent: {}
+[77.157660] (-) TimerEvent: {}
+[77.258481] (-) TimerEvent: {}
+[77.359318] (-) TimerEvent: {}
+[77.460142] (-) TimerEvent: {}
+[77.561015] (-) TimerEvent: {}
+[77.661830] (-) TimerEvent: {}
+[77.762664] (-) TimerEvent: {}
+[77.863473] (-) TimerEvent: {}
+[77.964290] (-) TimerEvent: {}
+[78.065095] (-) TimerEvent: {}
+[78.165919] (-) TimerEvent: {}
+[78.266751] (-) TimerEvent: {}
+[78.367733] (-) TimerEvent: {}
+[78.468548] (-) TimerEvent: {}
+[78.569398] (-) TimerEvent: {}
+[78.670277] (-) TimerEvent: {}
+[78.771102] (-) TimerEvent: {}
+[78.871916] (-) TimerEvent: {}
+[78.972755] (-) TimerEvent: {}
+[79.073575] (-) TimerEvent: {}
+[79.174403] (-) TimerEvent: {}
+[79.275241] (-) TimerEvent: {}
+[79.376043] (-) TimerEvent: {}
+[79.476837] (-) TimerEvent: {}
+[79.577631] (-) TimerEvent: {}
+[79.678453] (-) TimerEvent: {}
+[79.779262] (-) TimerEvent: {}
+[79.880078] (-) TimerEvent: {}
+[79.980950] (-) TimerEvent: {}
+[80.081754] (-) TimerEvent: {}
+[80.182571] (-) TimerEvent: {}
+[80.283381] (-) TimerEvent: {}
+[80.384192] (-) TimerEvent: {}
+[80.485015] (-) TimerEvent: {}
+[80.585837] (-) TimerEvent: {}
+[80.686710] (-) TimerEvent: {}
+[80.787648] (-) TimerEvent: {}
+[80.888587] (-) TimerEvent: {}
+[80.989526] (-) TimerEvent: {}
+[81.090424] (-) TimerEvent: {}
+[81.191320] (-) TimerEvent: {}
+[81.292235] (-) TimerEvent: {}
+[81.393054] (-) TimerEvent: {}
+[81.493893] (-) TimerEvent: {}
+[81.594744] (-) TimerEvent: {}
+[81.695607] (-) TimerEvent: {}
+[81.796442] (-) TimerEvent: {}
+[81.897284] (-) TimerEvent: {}
+[81.998144] (-) TimerEvent: {}
+[82.099006] (-) TimerEvent: {}
+[82.199926] (-) TimerEvent: {}
+[82.300861] (-) TimerEvent: {}
+[82.401753] (-) TimerEvent: {}
+[82.502630] (-) TimerEvent: {}
+[82.603463] (-) TimerEvent: {}
+[82.704280] (-) TimerEvent: {}
+[82.805106] (-) TimerEvent: {}
+[82.905922] (-) TimerEvent: {}
+[83.006739] (-) TimerEvent: {}
+[83.107566] (-) TimerEvent: {}
+[83.208400] (-) TimerEvent: {}
+[83.309230] (-) TimerEvent: {}
+[83.410048] (-) TimerEvent: {}
+[83.510894] (-) TimerEvent: {}
+[83.611724] (-) TimerEvent: {}
+[83.712538] (-) TimerEvent: {}
+[83.813364] (-) TimerEvent: {}
+[83.914195] (-) TimerEvent: {}
+[84.015035] (-) TimerEvent: {}
+[84.115881] (-) TimerEvent: {}
+[84.216716] (-) TimerEvent: {}
+[84.317553] (-) TimerEvent: {}
+[84.418383] (-) TimerEvent: {}
+[84.519217] (-) TimerEvent: {}
+[84.620048] (-) TimerEvent: {}
+[84.720905] (-) TimerEvent: {}
+[84.821766] (-) TimerEvent: {}
+[84.922589] (-) TimerEvent: {}
+[85.023396] (-) TimerEvent: {}
+[85.124213] (-) TimerEvent: {}
+[85.225025] (-) TimerEvent: {}
+[85.325833] (-) TimerEvent: {}
+[85.426639] (-) TimerEvent: {}
+[85.527461] (-) TimerEvent: {}
+[85.628283] (-) TimerEvent: {}
+[85.729087] (-) TimerEvent: {}
+[85.829909] (-) TimerEvent: {}
+[85.930759] (-) TimerEvent: {}
+[86.031583] (-) TimerEvent: {}
+[86.132401] (-) TimerEvent: {}
+[86.233228] (-) TimerEvent: {}
+[86.334042] (-) TimerEvent: {}
+[86.434864] (-) TimerEvent: {}
+[86.535701] (-) TimerEvent: {}
+[86.636533] (-) TimerEvent: {}
+[86.737363] (-) TimerEvent: {}
+[86.838201] (-) TimerEvent: {}
+[86.939043] (-) TimerEvent: {}
+[87.039879] (-) TimerEvent: {}
+[87.140766] (-) TimerEvent: {}
+[87.241588] (-) TimerEvent: {}
+[87.342392] (-) TimerEvent: {}
+[87.443221] (-) TimerEvent: {}
+[87.544063] (-) TimerEvent: {}
+[87.644925] (-) TimerEvent: {}
+[87.745729] (-) TimerEvent: {}
+[87.846516] (-) TimerEvent: {}
+[87.947319] (-) TimerEvent: {}
+[88.048162] (-) TimerEvent: {}
+[88.149019] (-) TimerEvent: {}
+[88.249840] (-) TimerEvent: {}
+[88.350692] (-) TimerEvent: {}
+[88.451551] (-) TimerEvent: {}
+[88.552455] (-) TimerEvent: {}
+[88.653262] (-) TimerEvent: {}
+[88.754108] (-) TimerEvent: {}
+[88.854906] (-) TimerEvent: {}
+[88.955785] (-) TimerEvent: {}
+[89.003474] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable racing_obstacle_detection_yolo\x1b[0m\n'}
+[89.055966] (-) TimerEvent: {}
+[89.156881] (-) TimerEvent: {}
+[89.257762] (-) TimerEvent: {}
+[89.358659] (-) TimerEvent: {}
+[89.459584] (-) TimerEvent: {}
+[89.560568] (-) TimerEvent: {}
+[89.661449] (-) TimerEvent: {}
+[89.762392] (-) TimerEvent: {}
+[89.863247] (-) TimerEvent: {}
+[89.964140] (-) TimerEvent: {}
+[90.064967] (-) TimerEvent: {}
+[90.165765] (-) TimerEvent: {}
+[90.266633] (-) TimerEvent: {}
+[90.367451] (-) TimerEvent: {}
+[90.468297] (-) TimerEvent: {}
+[90.569062] (-) TimerEvent: {}
+[90.669863] (-) TimerEvent: {}
+[90.770753] (-) TimerEvent: {}
+[90.871629] (-) TimerEvent: {}
+[90.972407] (-) TimerEvent: {}
+[91.073149] (-) TimerEvent: {}
+[91.173979] (-) TimerEvent: {}
+[91.274768] (-) TimerEvent: {}
+[91.375594] (-) TimerEvent: {}
+[91.476379] (-) TimerEvent: {}
+[91.577209] (-) TimerEvent: {}
+[91.678001] (-) TimerEvent: {}
+[91.778775] (-) TimerEvent: {}
+[91.879515] (-) TimerEvent: {}
+[91.980330] (-) TimerEvent: {}
+[92.081083] (-) TimerEvent: {}
+[92.181853] (-) TimerEvent: {}
+[92.282652] (-) TimerEvent: {}
+[92.383505] (-) TimerEvent: {}
+[92.484311] (-) TimerEvent: {}
+[92.585084] (-) TimerEvent: {}
+[92.685929] (-) TimerEvent: {}
+[92.786709] (-) TimerEvent: {}
+[92.887502] (-) TimerEvent: {}
+[92.988335] (-) TimerEvent: {}
+[93.089152] (-) TimerEvent: {}
+[93.189930] (-) TimerEvent: {}
+[93.290725] (-) TimerEvent: {}
+[93.391486] (-) TimerEvent: {}
+[93.492232] (-) TimerEvent: {}
+[93.592975] (-) TimerEvent: {}
+[93.693703] (-) TimerEvent: {}
+[93.794435] (-) TimerEvent: {}
+[93.895159] (-) TimerEvent: {}
+[93.995889] (-) TimerEvent: {}
+[94.096617] (-) TimerEvent: {}
+[94.197407] (-) TimerEvent: {}
+[94.298228] (-) TimerEvent: {}
+[94.398977] (-) TimerEvent: {}
+[94.499694] (-) TimerEvent: {}
+[94.600459] (-) TimerEvent: {}
+[94.701247] (-) TimerEvent: {}
+[94.802031] (-) TimerEvent: {}
+[94.902801] (-) TimerEvent: {}
+[95.003545] (-) TimerEvent: {}
+[95.104278] (-) TimerEvent: {}
+[95.205032] (-) TimerEvent: {}
+[95.305811] (-) TimerEvent: {}
+[95.406572] (-) TimerEvent: {}
+[95.507319] (-) TimerEvent: {}
+[95.608062] (-) TimerEvent: {}
+[95.708810] (-) TimerEvent: {}
+[95.809564] (-) TimerEvent: {}
+[95.910338] (-) TimerEvent: {}
+[96.011070] (-) TimerEvent: {}
+[96.111813] (-) TimerEvent: {}
+[96.212609] (-) TimerEvent: {}
+[96.313357] (-) TimerEvent: {}
+[96.414063] (-) TimerEvent: {}
+[96.514764] (-) TimerEvent: {}
+[96.615471] (-) TimerEvent: {}
+[96.716185] (-) TimerEvent: {}
+[96.816934] (-) TimerEvent: {}
+[96.917687] (-) TimerEvent: {}
+[97.018456] (-) TimerEvent: {}
+[97.033930] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'[100%] Built target racing_obstacle_detection_yolo\n'}
+[97.103974] (racing_obstacle_detection_yolo) CommandEnded: {'returncode': 0}
+[97.106565] (racing_obstacle_detection_yolo) JobProgress: {'identifier': 'racing_obstacle_detection_yolo', 'progress': 'install'}
+[97.118586] (-) TimerEvent: {}
+[97.157656] (racing_obstacle_detection_yolo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/userdata/racing_ws/build/racing_obstacle_detection_yolo'], 'cwd': '/userdata/racing_ws/build/racing_obstacle_detection_yolo', 'env': OrderedDict([('USER', 'root'), ('SSH_CLIENT', '192.168.0.104 58765 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib:'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('OLDPWD', '/userdata'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('DEBUGINFOD_URLS', ''), ('TROS_DISTRO', 'humble'), ('COLCON_PREFIX_PATH', '/userdata/racing_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/hobot/bin/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/userdata/racing_ws/install/racing_obstacle_detection_yolo:/opt/tros/humble:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/userdata/racing_ws/build/racing_obstacle_detection_yolo'), ('SSH_CONNECTION', '192.168.0.104 58765 192.168.0.109 22'), ('PYTHONPATH', '/opt/tros/humble/lib/python3.10/site-packages:/opt/tros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/userdata/racing_ws/install/racing_obstacle_detection_yolo:/opt/tros/humble:/opt/ros/humble')]), 'shell': False}
+[97.196262] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[97.197143] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/avoid_obstacle\n'}
+[97.218766] (-) TimerEvent: {}
+[97.220264] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Set runtime path of "/userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/avoid_obstacle" to ""\n'}
+[97.221044] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/racing_obstacle_detection_yolo\n'}
+[97.257241] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Set runtime path of "/userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/racing_obstacle_detection_yolo" to ""\n'}
+[97.258176] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config/\n'}
+[97.258737] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//yolov5sconfig.json\n'}
+[97.259246] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//obstacles.list\n'}
+[97.259681] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//obstacles_simulation.list\n'}
+[97.260102] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//race_obstacle_detection_simulation.bin\n'}
+[97.308681] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//race_obstacle_detection.bin\n'}
+[97.318889] (-) TimerEvent: {}
+[97.357737] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//yolov5sconfig_simulation.json\n'}
+[97.358518] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch\n'}
+[97.359080] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__\n'}
+[97.359592] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__/racing_obstacle_detection.launch.cpython-38.pyc\n'}
+[97.360094] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__/line_follower_detection.cpython-38.pyc\n'}
+[97.360686] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__/line_follower_detection.launch.cpython-38.pyc\n'}
+[97.361117] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/racing_obstacle_detection_yolo.launch.py\n'}
+[97.361773] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/ament_index/resource_index/package_run_dependencies/racing_obstacle_detection_yolo\n'}
+[97.362518] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/ament_index/resource_index/parent_prefix_path/racing_obstacle_detection_yolo\n'}
+[97.363256] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/ament_prefix_path.sh\n'}
+[97.363840] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/ament_prefix_path.dsv\n'}
+[97.364396] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/path.sh\n'}
+[97.364934] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/path.dsv\n'}
+[97.365496] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.bash\n'}
+[97.366041] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.sh\n'}
+[97.366600] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.zsh\n'}
+[97.367143] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.dsv\n'}
+[97.367678] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/package.dsv\n'}
+[97.368404] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/ament_index/resource_index/packages/racing_obstacle_detection_yolo\n'}
+[97.369077] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/cmake/racing_obstacle_detection_yoloConfig.cmake\n'}
+[97.369568] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/cmake/racing_obstacle_detection_yoloConfig-version.cmake\n'}
+[97.370091] (racing_obstacle_detection_yolo) StdoutLine: {'line': b'-- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/package.xml\n'}
+[97.379527] (racing_obstacle_detection_yolo) CommandEnded: {'returncode': 0}
+[97.419958] (-) TimerEvent: {}
+[97.502245] (racing_obstacle_detection_yolo) JobEnded: {'identifier': 'racing_obstacle_detection_yolo', 'rc': 0}
+[97.505814] (-) EventReactorShutdown: {}

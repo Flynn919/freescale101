@@ -1,0 +1,156 @@
+[0.042s] Invoking command in '/userdata/racing_ws/build/racing_obstacle_detection_yolo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /userdata/racing_ws/src/racing_obstacle_detection_yolo -DCMAKE_INSTALL_PREFIX=/userdata/racing_ws/install/racing_obstacle_detection_yolo
+[0.355s] -- The C compiler identification is GNU 11.2.0
+[0.697s] -- The CXX compiler identification is GNU 11.2.0
+[0.732s] -- Detecting C compiler ABI info
+[1.106s] -- Detecting C compiler ABI info - done
+[1.172s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.173s] -- Detecting C compile features
+[1.175s] -- Detecting C compile features - done
+[1.191s] -- Detecting CXX compiler ABI info
+[1.602s] -- Detecting CXX compiler ABI info - done
+[1.681s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.682s] -- Detecting CXX compile features
+[1.684s] -- Detecting CXX compile features - done
+[1.693s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.602s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.101s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[3.286s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.309s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.351s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.414s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.499s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.722s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.733s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.119s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.241s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.415s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.451s] -- Looking for pthread.h
+[4.850s] -- Looking for pthread.h - found
+[4.851s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.215s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.220s] -- Found Threads: TRUE  
+[5.516s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[5.698s] -- Found ai_msgs: 2.0.1 (/opt/tros/humble/share/ai_msgs/cmake)
+[5.800s] -- Found hbm_img_msgs: 2.0.0 (/opt/tros/humble/share/hbm_img_msgs/cmake)
+[5.870s] -- Found dnn_node: 2.4.1 (/opt/tros/humble/share/dnn_node/cmake)
+[5.885s] -- Found hobot_cv: 2.3.0 (/opt/tros/humble/share/hobot_cv/cmake)
+[5.903s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[5.962s] [0mbuild platform X3[0m
+[5.962s] [0mPREFIX_PATH is x3[0m
+[5.963s] [0mSYS_ROOT is [0m
+[5.963s] [0mhobot_cv_LIBRARIES is /opt/tros/humble/lib/libhobot_cv.so[0m
+[5.964s] [0mupdate HOBOTCV_LIB_INSTALL_PATH as /opt/tros/humble/lib[0m
+[5.964s] [0mHOBOTCV_LIB_INSTALL_PATH is /opt/tros/humble/lib[0m
+[6.396s] -- Configuring done
+[6.505s] -- Generating done
+[6.544s] -- Build files have been written to: /userdata/racing_ws/build/racing_obstacle_detection_yolo
+[6.616s] Invoked command in '/userdata/racing_ws/build/racing_obstacle_detection_yolo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake /userdata/racing_ws/src/racing_obstacle_detection_yolo -DCMAKE_INSTALL_PREFIX=/userdata/racing_ws/install/racing_obstacle_detection_yolo
+[6.625s] Invoking command in '/userdata/racing_ws/build/racing_obstacle_detection_yolo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /userdata/racing_ws/build/racing_obstacle_detection_yolo -- -j8 -l8
+[6.844s] [ 66%] [32mBuilding CXX object CMakeFiles/racing_obstacle_detection_yolo.dir/src/sample.cpp.o[0m
+[6.845s] [ 66%] [32mBuilding CXX object CMakeFiles/racing_obstacle_detection_yolo.dir/src/parser.cpp.o[0m
+[6.845s] [ 66%] [32mBuilding CXX object CMakeFiles/racing_obstacle_detection_yolo.dir/src/image_utils.cpp.o[0m
+[6.846s] [ 66%] [32mBuilding CXX object CMakeFiles/avoid_obstacle.dir/src/avoid_obstacle.cpp.o[0m
+[31.776s] [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:201:18:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Khobot::dnn_node::racing_obstacle_detection::PTQYolo5Config::dequantize_scale[m[K’ [[01;35m[K-Wmissing-field-initializers[m[K]
+[31.776s]   201 |     {"line","zt"}[01;35m[K}[m[K;
+[31.777s]       |                  [01;35m[K^[m[K
+[31.940s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[31.941s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[31.941s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[31.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[31.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[31.942s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[31.943s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[31.943s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[31.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[31.944s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[31.945s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[31.945s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:23[m[K,
+[31.945s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node.h:22[m[K,
+[31.946s]                  from [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:19[m[K:
+[31.946s] [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:[m[K In member function ‘[01m[Kvoid ObstacleDetectionNode::FeedHbmImg(hbm_img_msgs::msg::HbmMsg1080P_<std::allocator<void> >::ConstSharedPtr)[m[K’:
+[31.947s] [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:299:18:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kstd::array<unsigned char, 12>::const_pointer[m[K’ {aka ‘[01m[Kconst unsigned char*[m[K’} [[01;35m[K-Wformat=[m[K]
+[31.947s]   299 |                  [01;35m[K"Only support nv12 img encoding! Using hobot codec to process "[m[K
+[31.948s]       |                  [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[31.948s]   300 | [01;35m[K                 "%d encoding img."[m[K,
+[31.949s]       |                  [01;35m[K~~~~~~~~~~~~~~~~~~[m[K
+[31.949s]   301 |                  [32m[Kimg_msg->encoding.data()[m[K);
+[31.949s]       |                  [32m[K~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[31.950s]       |                                        [32m[K|[m[K
+[31.950s]       |                                        [32m[Kstd::array<unsigned char, 12>::const_pointer {aka const unsigned char*}[m[K
+[31.951s] [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:300:20:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[31.951s]   300 |                  "[01;36m[K%d[m[K encoding img.",
+[31.951s]       |                   [01;36m[K~^[m[K
+[31.952s]       |                    [01;36m[K|[m[K
+[31.952s]       |                    [01;36m[Kint[m[K
+[31.953s]       |                   [32m[K%hhn[m[K
+[32.182s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[32.183s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[32.183s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[32.184s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[32.184s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[32.185s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[32.185s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[32.186s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[32.186s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[32.186s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[32.187s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[32.187s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node_data.h:23[m[K,
+[32.188s]                  from [01m[K/opt/tros/humble/include/dnn_node/dnn_node.h:22[m[K,
+[32.188s]                  from [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:19[m[K:
+[32.189s] [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:[m[K In member function ‘[01m[Kvirtual int ObstacleDetectionNode::PostProcess(const std::shared_ptr<hobot::dnn_node::DnnNodeOutput>&)[m[K’:
+[32.189s] [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:488:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 8 has type ‘[01m[Klong int[m[K’ [[01;35m[K-Wformat=[m[K]
+[32.190s]   488 |                   [01;35m[K"input fps: %.2f, out fps: %.2f, infer time ms: %d, "[m[K
+[32.190s]       |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[32.190s]   489 | [01;35m[K                  "post process time ms: %d"[m[K,
+[32.191s]       |                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[32.191s] ......
+[32.192s]   493 |                   [32m[Kinterval[m[K);
+[32.192s]       |                   [32m[K~~~~~~~~[m[K
+[32.193s]       |                   [32m[K|[m[K
+[32.193s]       |                   [32m[Klong int[m[K
+[32.193s] [01m[K/userdata/racing_ws/src/racing_obstacle_detection_yolo/src/sample.cpp:489:43:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[32.194s]   489 |                   "post process time ms: [01;36m[K%d[m[K",
+[32.194s]       |                                          [01;36m[K~^[m[K
+[32.195s]       |                                           [01;36m[K|[m[K
+[32.195s]       |                                           [01;36m[Kint[m[K
+[32.195s]       |                                          [32m[K%ld[m[K
+[62.333s] [ 83%] [32m[1mLinking CXX executable avoid_obstacle[0m
+[65.696s] [ 83%] Built target avoid_obstacle
+[89.001s] [100%] [32m[1mLinking CXX executable racing_obstacle_detection_yolo[0m
+[97.031s] [100%] Built target racing_obstacle_detection_yolo
+[97.102s] Invoked command in '/userdata/racing_ws/build/racing_obstacle_detection_yolo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --build /userdata/racing_ws/build/racing_obstacle_detection_yolo -- -j8 -l8
+[97.160s] Invoking command in '/userdata/racing_ws/build/racing_obstacle_detection_yolo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /userdata/racing_ws/build/racing_obstacle_detection_yolo
+[97.194s] -- Install configuration: ""
+[97.194s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/avoid_obstacle
+[97.218s] -- Set runtime path of "/userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/avoid_obstacle" to ""
+[97.218s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/racing_obstacle_detection_yolo
+[97.255s] -- Set runtime path of "/userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/racing_obstacle_detection_yolo" to ""
+[97.255s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config/
+[97.256s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//yolov5sconfig.json
+[97.256s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//obstacles.list
+[97.257s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//obstacles_simulation.list
+[97.257s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//race_obstacle_detection_simulation.bin
+[97.306s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//race_obstacle_detection.bin
+[97.355s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/lib/racing_obstacle_detection_yolo/config//yolov5sconfig_simulation.json
+[97.356s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch
+[97.356s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__
+[97.357s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__/racing_obstacle_detection.launch.cpython-38.pyc
+[97.357s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__/line_follower_detection.cpython-38.pyc
+[97.358s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/__pycache__/line_follower_detection.launch.cpython-38.pyc
+[97.358s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/launch/racing_obstacle_detection_yolo.launch.py
+[97.359s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/ament_index/resource_index/package_run_dependencies/racing_obstacle_detection_yolo
+[97.360s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/ament_index/resource_index/parent_prefix_path/racing_obstacle_detection_yolo
+[97.360s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/ament_prefix_path.sh
+[97.361s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/ament_prefix_path.dsv
+[97.362s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/path.sh
+[97.362s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/environment/path.dsv
+[97.363s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.bash
+[97.363s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.sh
+[97.364s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.zsh
+[97.364s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/local_setup.dsv
+[97.365s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/package.dsv
+[97.366s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/ament_index/resource_index/packages/racing_obstacle_detection_yolo
+[97.366s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/cmake/racing_obstacle_detection_yoloConfig.cmake
+[97.367s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/cmake/racing_obstacle_detection_yoloConfig-version.cmake
+[97.367s] -- Installing: /userdata/racing_ws/install/racing_obstacle_detection_yolo/share/racing_obstacle_detection_yolo/package.xml
+[97.379s] Invoked command in '/userdata/racing_ws/build/racing_obstacle_detection_yolo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/tros/humble:/opt/ros/humble /usr/bin/cmake --install /userdata/racing_ws/build/racing_obstacle_detection_yolo

@@ -1,0 +1,4 @@
+source;share/racing_obstacle_detection_yolo/local_setup.bash
+source;share/racing_obstacle_detection_yolo/local_setup.dsv
+source;share/racing_obstacle_detection_yolo/local_setup.sh
+source;share/racing_obstacle_detection_yolo/local_setup.zsh

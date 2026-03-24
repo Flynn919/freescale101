@@ -1,0 +1,32 @@
+[0.083s] Invoking command in '/userdata/dev_ws/build/origincar_competition': CMAKE_PREFIX_PATH=/userdata/dev_ws/install/serial:/userdata/dev_ws/install/origincar_msg:/userdata/dev_ws/install/ackermann_msgs:/userdata/dev_ws/install/utils:/userdata/dev_ws/install/origincar_competition:/userdata/dev_ws/install/origincar_base:/userdata/dev_ws/install/qr_decoder:/userdata/dev_ws/install/origincar_description:/userdata/dev_ws/install/origincar_bringup:/userdata/dev_ws/install/imu_complementary_filter:/userdata/racing_ws/install/racing_obstacle_detection_yolo:/userdata/dev_ws/install/origincar_qr:/userdata/dev_ws/install/image_upload_analyzer:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/userdata/dev_ws/install/origincar_msg/lib:/userdata/dev_ws/install/ackermann_msgs/lib:/userdata/dev_ws/install/origincar_base/lib:/userdata/dev_ws/install/serial/lib:/userdata/dev_ws/install/imu_complementary_filter/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake --build /userdata/dev_ws/build/origincar_competition -- -j8 -l8
+[0.378s] [ 50%] [32mBuilding CXX object CMakeFiles/origincar_competition.dir/src/origincar_competition.cpp.o[0m
+[15.411s] [01m[K/userdata/dev_ws/src/origincar/origincar_competition/src/origincar_competition.cpp:[m[K In member function ‘[01m[Kvoid CompleteControl::handleAiMsg(ai_msgs::msg::PerceptionTargets_<std::allocator<void> >::SharedPtr)[m[K’:
+[15.412s] [01m[K/userdata/dev_ws/src/origincar/origincar_competition/src/origincar_competition.cpp:405:41:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator<[m[K’ (operand types are ‘[01m[Krclcpp::Duration[m[K’ and ‘[01m[Kdouble[m[K’)
+[15.412s]   405 |             if([32m[Ktime_since_recovery_start[m[K[01;31m[K<[m[K[34m[K0.3[m[K)
+[15.413s]       |                [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~[m[K[01;31m[K^[m[K[34m[K~~~[m[K
+[15.413s]       |                [32m[K|[m[K                         [34m[K|[m[K
+[15.414s]       |                [32m[Krclcpp::Duration[m[K          [34m[Kdouble[m[K
+[15.414s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[15.415s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[15.415s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[15.416s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[15.416s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[15.417s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[15.417s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[15.417s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[15.418s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[15.418s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[15.419s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[15.419s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[15.420s]                  from [01m[K/userdata/dev_ws/src/origincar/origincar_competition/include/origincar_competition/origincar_competition.h:4[m[K,
+[15.420s]                  from [01m[K/userdata/dev_ws/src/origincar/origincar_competition/src/origincar_competition.cpp:1[m[K:
+[15.421s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:81:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Duration::operator<(const rclcpp::Duration&) const[m[K’
+[15.421s]    81 |   [01;36m[Koperator[m[K<(const rclcpp::Duration & rhs) const;
+[15.422s]       |   [01;36m[K^~~~~~~~[m[K
+[15.422s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:81:38:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kdouble[m[K’ to ‘[01m[Kconst rclcpp::Duration&[m[K’
+[15.422s]    81 |   operator<([01;36m[Kconst rclcpp::Duration & rhs[m[K) const;
+[15.423s]       |             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[44.796s] gmake[2]: *** [CMakeFiles/origincar_competition.dir/build.make:76：CMakeFiles/origincar_competition.dir/src/origincar_competition.cpp.o] 错误 1
+[44.798s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/origincar_competition.dir/all] 错误 2
+[44.799s] gmake: *** [Makefile:146：all] 错误 2
+[44.810s] Invoked command in '/userdata/dev_ws/build/origincar_competition' returned '2': CMAKE_PREFIX_PATH=/userdata/dev_ws/install/serial:/userdata/dev_ws/install/origincar_msg:/userdata/dev_ws/install/ackermann_msgs:/userdata/dev_ws/install/utils:/userdata/dev_ws/install/origincar_competition:/userdata/dev_ws/install/origincar_base:/userdata/dev_ws/install/qr_decoder:/userdata/dev_ws/install/origincar_description:/userdata/dev_ws/install/origincar_bringup:/userdata/dev_ws/install/imu_complementary_filter:/userdata/racing_ws/install/racing_obstacle_detection_yolo:/userdata/dev_ws/install/origincar_qr:/userdata/dev_ws/install/image_upload_analyzer:/opt/tros/humble:/opt/ros/humble LD_LIBRARY_PATH=/userdata/dev_ws/install/origincar_msg/lib:/userdata/dev_ws/install/ackermann_msgs/lib:/userdata/dev_ws/install/origincar_base/lib:/userdata/dev_ws/install/serial/lib:/userdata/dev_ws/install/imu_complementary_filter/lib:/opt/tros/humble/lib/aarch64-linux-gnu:/opt/tros/humble/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/hobot/lib:/app/lib:/app/pub/lib:/middleware/lib:/middleware/pub/lib:/usr/hobot/lib/sensor:/system/lib:/system/usr/lib:/lib /usr/bin/cmake --build /userdata/dev_ws/build/origincar_competition -- -j8 -l8

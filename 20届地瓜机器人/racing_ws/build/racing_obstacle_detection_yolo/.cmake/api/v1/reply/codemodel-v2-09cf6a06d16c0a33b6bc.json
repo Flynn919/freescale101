@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-f3941ea6e2f643df6a14.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "racing_obstacle_detection_yolo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "avoid_obstacle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-avoid_obstacle-0651dcb3506d41b71d8a.json",
+					"name" : "avoid_obstacle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "racing_obstacle_detection_yolo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-racing_obstacle_detection_yolo-ef32a0a5578b91939f0b.json",
+					"name" : "racing_obstacle_detection_yolo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "racing_obstacle_detection_yolo_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-racing_obstacle_detection_yolo_uninstall-b7cf8936adae93b596cb.json",
+					"name" : "racing_obstacle_detection_yolo_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-46a1efaf4d375eac9b27.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/userdata/racing_ws/build/racing_obstacle_detection_yolo",
+		"source" : "/userdata/racing_ws/src/racing_obstacle_detection_yolo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
