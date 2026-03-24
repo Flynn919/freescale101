@@ -1,0 +1,5 @@
+{
+    "mode": "professional",
+    "model_dir": "/home/edgeboard/work/nfs/PPDeliveryProjects/model",
+    "model_file": "deploy_paddle"
+}
