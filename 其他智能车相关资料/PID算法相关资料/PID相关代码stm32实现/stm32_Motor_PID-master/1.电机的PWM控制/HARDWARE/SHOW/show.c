@@ -1,0 +1,31 @@
+
+#include "show.h"
+
+/**************************************************************************
+Function: OLED display
+Input   : none
+Output  : none
+函数功能：OLED显示
+入口参数：无
+返回  值：无
+**************************************************************************/
+
+void oled_show(void)
+{
+			//===============第一行=====================//
+	     OLED_ShowString(1,1,"Status:");	
+		if(Flag_MotorSwitch)         OLED_ShowString(1,10,"ON ");
+		if(!Flag_MotorSwitch)        OLED_ShowString(1,10,"OFF ");		
+	
+			//===============第二行=====================//
+
+	    OLED_ShowString(2,1,"PWM:");
+		if(Flag_MotorDir&&Flag_MotorSwitch) 
+		 OLED_ShowSignedNum(2,8,Target_Pwm,4);
+		if(!Flag_MotorDir&&Flag_MotorSwitch) 
+		 OLED_ShowSignedNum(2,8,-Target_Pwm,4);	
+	   
+}
+
+
+
