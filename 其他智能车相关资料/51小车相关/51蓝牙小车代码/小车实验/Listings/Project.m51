@@ -1,0 +1,300 @@
+BL51 BANKED LINKER/LOCATER V6.22.2.0                                                    03/28/2023  22:41:04  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22.2.0, INVOKED BY:
+D:\KEIL5\C51\BIN\BL51.EXE .\Objects\main.obj TO .\Objects\Project PRINT (.\Listings\Project.m51) RAMSIZE (256) DISABLEWA
+>> RNING (16)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\Objects\main.obj (MAIN)
+  D:\KEIL5\C51\LIB\C51S.LIB (?C_STARTUP)
+  D:\KEIL5\C51\LIB\C51S.LIB (?C_INIT)
+
+
+LINK MAP OF MODULE:  .\Objects\Project (MAIN)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0003H     UNIT         ?DT?MAIN
+            DATA    000BH     0002H     UNIT         _DATA_GROUP_
+            IDATA   000DH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+            CODE    0003H     0004H     UNIT         ?C_INITSEG
+                    0007H     0004H                  *** GAP ***
+            CODE    000BH     0003H     ABSOLUTE     
+            CODE    000EH     0010H     UNIT         ?PR?TIMER0INIT?MAIN
+                    001EH     0005H                  *** GAP ***
+            CODE    0023H     0003H     ABSOLUTE     
+            CODE    0026H     008CH     UNIT         ?C_C51STARTUP
+            CODE    00B2H     006FH     UNIT         ?PR?MAIN?MAIN
+            CODE    0121H     0049H     UNIT         ?PR?T0ISP?MAIN
+            CODE    016AH     0016H     UNIT         ?PR?BLUETOOTH_INIT?MAIN
+            CODE    0180H     000FH     UNIT         ?PR?STRAIGHT?MAIN
+            CODE    018FH     000FH     UNIT         ?PR?TURNLEFT?MAIN
+            CODE    019EH     000FH     UNIT         ?PR?TURNRIGHT?MAIN
+            CODE    01ADH     000FH     UNIT         ?PR?BACK?MAIN
+            CODE    01BCH     000EH     UNIT         ?PR?STOP?MAIN
+            CODE    01CAH     000EH     UNIT         ?PR?_BLUETOOTH_SEND?MAIN
+            CODE    01D8H     0009H     UNIT         ?PR?UART?MAIN
+
+
+
+OVERLAY MAP OF MODULE:   .\Objects\Project (MAIN)
+
+
+SEGMENT                            DATA_GROUP 
+  +--> CALLED SEGMENT            START    LENGTH
+------------------------------------------------
+?PR?T0ISP?MAIN                   000BH    0002H
+
+*** NEW ROOT ***************************************************
+
+BL51 BANKED LINKER/LOCATER V6.22.2.0                                                  03/28/2023  22:41:04  PAGE 2
+
+
+?C_C51STARTUP                    -----    -----
+  +--> ?PR?MAIN?MAIN
+  +--> ?C_INITSEG
+
+?PR?MAIN?MAIN                    -----    -----
+  +--> ?PR?STOP?MAIN
+  +--> ?PR?BLUETOOTH_INIT?MAIN
+  +--> ?PR?TIMER0INIT?MAIN
+  +--> ?PR?STRAIGHT?MAIN
+  +--> ?PR?TURNLEFT?MAIN
+  +--> ?PR?TURNRIGHT?MAIN
+  +--> ?PR?BACK?MAIN
+
+
+
+SYMBOL TABLE OF MODULE:  .\Objects\Project (MAIN)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        MAIN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:00A0H         PUBLIC        P2
+  B:00A8H.7       PUBLIC        EA
+  C:01ADH         PUBLIC        back
+  B:00A8H.4       PUBLIC        ES
+  B:0098H.0       PUBLIC        RI
+  B:0098H.1       PUBLIC        TI
+  C:01D8H         PUBLIC        Uart
+  C:00B2H         PUBLIC        main
+  C:01CAH         PUBLIC        _Bluetooth_Send
+  D:0099H         PUBLIC        SBUF
+  D:0087H         PUBLIC        PCON
+  C:016AH         PUBLIC        Bluetooth_Init
+  D:0098H         PUBLIC        SCON
+  D:0089H         PUBLIC        TMOD
+  D:0008H         PUBLIC        PWMA
+  D:0009H         PUBLIC        PWMB
+  C:01BCH         PUBLIC        stop
+  B:00A0H.4       PUBLIC        IN1
+  B:00A0H.3       PUBLIC        IN2
+  B:00A8H.1       PUBLIC        ET0
+  B:00A0H.2       PUBLIC        IN3
+  C:000EH         PUBLIC        Timer0Init
+  B:00A0H.1       PUBLIC        IN4
+  D:008CH         PUBLIC        TH0
+  D:008DH         PUBLIC        TH1
+  D:008AH         PUBLIC        TL0
+  D:008BH         PUBLIC        TL1
+  C:0121H         PUBLIC        T0isp
+  B:00A0H.5       PUBLIC        ENA
+  B:00A0H.0       PUBLIC        ENB
+  B:0088H.4       PUBLIC        TR0
+  B:0088H.6       PUBLIC        TR1
+  D:000AH         PUBLIC        command
+  C:0180H         PUBLIC        straight
+  C:019EH         PUBLIC        turnright
+BL51 BANKED LINKER/LOCATER V6.22.2.0                                                  03/28/2023  22:41:04  PAGE 3
+
+
+  C:018FH         PUBLIC        turnleft
+  -------         PROC          TIMER0INIT
+  C:000EH         LINE#         15
+  C:000EH         LINE#         16
+  C:000EH         LINE#         17
+  C:0011H         LINE#         18
+  C:0014H         LINE#         19
+  C:0017H         LINE#         20
+  C:0019H         LINE#         21
+  C:001BH         LINE#         22
+  C:001DH         LINE#         23
+  -------         ENDPROC       TIMER0INIT
+  -------         PROC          T0ISP
+  -------         DO            
+  D:000BH         SYMBOL        i
+  D:000CH         SYMBOL        j
+  -------         ENDDO         
+  C:0121H         LINE#         24
+  C:0125H         LINE#         27
+  C:0128H         LINE#         28
+  C:012BH         LINE#         29
+  C:012DH         LINE#         30
+  C:012FH         LINE#         31
+  C:0136H         LINE#         32
+  C:0136H         LINE#         33
+  C:0138H         LINE#         34
+  C:013AH         LINE#         36
+  C:013AH         LINE#         37
+  C:013CH         LINE#         38
+  C:0147H         LINE#         39
+  C:0147H         LINE#         40
+  C:014AH         LINE#         41
+  C:014AH         LINE#         42
+  C:014AH         LINE#         43
+  C:0151H         LINE#         44
+  C:0151H         LINE#         45
+  C:0153H         LINE#         46
+  C:0155H         LINE#         48
+  C:0155H         LINE#         49
+  C:0157H         LINE#         50
+  C:0162H         LINE#         51
+  C:0162H         LINE#         52
+  C:0165H         LINE#         53
+  C:0165H         LINE#         54
+  C:0165H         LINE#         55
+  -------         ENDPROC       T0ISP
+  -------         PROC          STRAIGHT
+  C:0180H         LINE#         56
+  C:0180H         LINE#         57
+  C:0180H         LINE#         58
+  C:0182H         LINE#         59
+  C:0184H         LINE#         60
+  C:0187H         LINE#         61
+  C:0189H         LINE#         62
+  C:018BH         LINE#         63
+  C:018EH         LINE#         64
+  -------         ENDPROC       STRAIGHT
+BL51 BANKED LINKER/LOCATER V6.22.2.0                                                  03/28/2023  22:41:04  PAGE 4
+
+
+  -------         PROC          TURNLEFT
+  C:018FH         LINE#         65
+  C:018FH         LINE#         66
+  C:018FH         LINE#         67
+  C:0191H         LINE#         68
+  C:0193H         LINE#         69
+  C:0196H         LINE#         70
+  C:0198H         LINE#         71
+  C:019AH         LINE#         72
+  C:019DH         LINE#         73
+  -------         ENDPROC       TURNLEFT
+  -------         PROC          TURNRIGHT
+  C:019EH         LINE#         74
+  C:019EH         LINE#         75
+  C:019EH         LINE#         76
+  C:01A0H         LINE#         77
+  C:01A2H         LINE#         78
+  C:01A5H         LINE#         79
+  C:01A7H         LINE#         80
+  C:01A9H         LINE#         81
+  C:01ACH         LINE#         82
+  -------         ENDPROC       TURNRIGHT
+  -------         PROC          STOP
+  C:01BCH         LINE#         83
+  C:01BCH         LINE#         84
+  C:01BCH         LINE#         85
+  C:01BEH         LINE#         86
+  C:01C0H         LINE#         87
+  C:01C3H         LINE#         88
+  C:01C5H         LINE#         89
+  C:01C7H         LINE#         90
+  C:01C9H         LINE#         91
+  -------         ENDPROC       STOP
+  -------         PROC          BACK
+  C:01ADH         LINE#         92
+  C:01ADH         LINE#         93
+  C:01ADH         LINE#         95
+  C:01AFH         LINE#         96
+  C:01B1H         LINE#         97
+  C:01B3H         LINE#         98
+  C:01B5H         LINE#         99
+  C:01B8H         LINE#         100
+  C:01BBH         LINE#         102
+  -------         ENDPROC       BACK
+  -------         PROC          BLUETOOTH_INIT
+  C:016AH         LINE#         104
+  C:016AH         LINE#         105
+  C:016AH         LINE#         106
+  C:016DH         LINE#         107
+  C:0170H         LINE#         108
+  C:0173H         LINE#         110
+  C:0176H         LINE#         111
+  C:0179H         LINE#         113
+  C:017BH         LINE#         114
+  C:017DH         LINE#         115
+  C:017FH         LINE#         116
+  -------         ENDPROC       BLUETOOTH_INIT
+BL51 BANKED LINKER/LOCATER V6.22.2.0                                                  03/28/2023  22:41:04  PAGE 5
+
+
+  -------         PROC          _BLUETOOTH_SEND
+  D:0007H         SYMBOL        dat
+  C:01CAH         LINE#         120
+  C:01CAH         LINE#         121
+  C:01CAH         LINE#         122
+  C:01CCH         LINE#         123
+  C:01CEH         LINE#         124
+  C:01D0H         LINE#         125
+  C:01D3H         LINE#         126
+  C:01D5H         LINE#         127
+  C:01D7H         LINE#         128
+  -------         ENDPROC       _BLUETOOTH_SEND
+  -------         PROC          UART
+  C:01D8H         LINE#         130
+  C:01D8H         LINE#         132
+  C:01DBH         LINE#         133
+  C:01DBH         LINE#         134
+  C:01DEH         LINE#         135
+  C:01E0H         LINE#         136
+  C:01E0H         LINE#         137
+  -------         ENDPROC       UART
+  -------         PROC          MAIN
+  C:00B2H         LINE#         139
+  C:00B2H         LINE#         140
+  C:00B2H         LINE#         141
+  C:00B5H         LINE#         142
+  C:00B8H         LINE#         143
+  C:00BBH         LINE#         144
+  C:00BBH         LINE#         145
+  C:00BBH         LINE#         147
+  C:00E6H         LINE#         148
+  C:00E6H         LINE#         149
+  C:00E9H         LINE#         150
+  C:00EBH         LINE#         151
+  C:00EEH         LINE#         153
+  C:00F0H         LINE#         154
+  C:00F3H         LINE#         156
+  C:00F5H         LINE#         157
+  C:00F8H         LINE#         159
+  C:00FAH         LINE#         160
+  C:00FDH         LINE#         162
+  C:00FFH         LINE#         163
+  C:00FFH         LINE#         164
+  C:0105H         LINE#         165
+  C:010BH         LINE#         166
+  C:010EH         LINE#         167
+  C:0110H         LINE#         168
+  C:0110H         LINE#         169
+  C:0116H         LINE#         170
+  C:011CH         LINE#         171
+  C:011FH         LINE#         172
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        MAIN
+
+Program Size: data=14.0 xdata=0 code=472
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)
